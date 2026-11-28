@@ -1,24 +1,24 @@
 {
-  "updatedAt": "28.11.2026 11:44",
+  "updatedAt": "28.11.2026 19:55",
   "team": {
     "name": "Jokerit",
     "position": 16,
-    "games": 25,
+    "games": 26,
     "wins": 7,
-    "losses": 16,
+    "losses": 17,
     "ot": 2,
     "points": 23
   },
   "nextGame": {
-    "date": "28.11.2026",
-    "time": "17:00",
-    "home": "SaiPa",
-    "away": "Jokerit"
+    "date": "02.12.2026",
+    "time": "18:30",
+    "home": "Jokerit",
+    "away": "Sport"
   },
   "lastGame": {
-    "date": "25.11.2026",
-    "home": "Jokerit",
-    "away": "KooKoo",
-    "result": "3–4"
+    "date": "28.11.2026",
+    "home": "SaiPa",
+    "away": "Jokerit",
+    "result": "4–3"
   }
 }
