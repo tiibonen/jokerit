@@ -72765,7 +72765,7 @@
       "powerplayGoals": 1,
       "shortHandedInstances": 4,
       "shortHandedGoals": 0,
-      "expectedGoals": 0.98,
+      "expectedGoals": 0.97,
       "ranking": 12,
       "gameStartDateTime": "2026-11-28T17:00:00+02:00",
       "logos": {
@@ -73056,14 +73056,14 @@
           "eventId": 152,
           "goalTypes": [],
           "assistantPlayerIds": [
-            40113846,
+            33388168,
             40215681
           ],
           "assistantPlayers": [
             {
-              "playerId": 40113846,
-              "firstName": "Joona",
-              "lastName": "Saarelainen"
+              "playerId": 33388168,
+              "firstName": "Kristjan",
+              "lastName": "Kombe"
             },
             {
               "playerId": 40215681,
@@ -73076,7 +73076,7 @@
           "homeTeamScore": 1,
           "awayTeamScore": 3,
           "assistsSoFarInSeason": {
-            "40113846": 4,
+            "33388168": 4,
             "40215681": 8
           },
           "goalsSoFarInSeason": 5,
@@ -74089,7 +74089,7 @@
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
-    "buyTicketsUrl": "https://elippu.net/saipa/53:591?affiliate=ADV",
+    "buyTicketsUrl": "https://elippu.net/saipa",
     "gamblingEvent": {
       "homeTeamOdds": 3700,
       "awayTeamOdds": 118,
@@ -74883,7 +74883,7 @@
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
-    "buyTicketsUrl": "https://www.ticketmaster.fi/event/assat-karpat-lippuja/1418592225",
+    "buyTicketsUrl": "https://www.ticketmaster.fi/assat",
     "gamblingEvent": {
       "homeTeamOdds": 122,
       "awayTeamOdds": 2700,
@@ -75170,7 +75170,7 @@
     "started": true,
     "ended": true,
     "gameTime": 3600,
-    "spectators": 1,
+    "spectators": 2144,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
@@ -75293,10 +75293,10 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/hctps/",
     "gamblingEvent": {
-      "homeTeamOdds": 164,
-      "awayTeamOdds": 485,
-      "tieOdds": 440,
-      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1035528"
+      "homeTeamOdds": 204,
+      "awayTeamOdds": 323,
+      "tieOdds": 395,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1522491"
     },
     "iceRink": {
       "id": 199,
@@ -77349,7 +77349,7 @@
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
-    "buyTicketsUrl": "https://elippu.net/saipa/53:592?affiliate=ADV",
+    "buyTicketsUrl": "https://elippu.net/saipa",
     "iceRink": {
       "id": 89,
       "name": "Lappeenrannan jäähalli I",
@@ -77781,7 +77781,7 @@
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
-    "buyTicketsUrl": "https://elippu.net/saipa/53:593?affiliate=ADV",
+    "buyTicketsUrl": "https://elippu.net/saipa",
     "iceRink": {
       "id": 89,
       "name": "Lappeenrannan jäähalli I",
