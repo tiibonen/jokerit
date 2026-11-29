@@ -75293,8 +75293,8 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/hctps/",
     "gamblingEvent": {
-      "homeTeamOdds": 205,
-      "awayTeamOdds": 326,
+      "homeTeamOdds": 202,
+      "awayTeamOdds": 333,
       "tieOdds": 400,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1522491"
     },
@@ -75406,6 +75406,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/jukurit/",
+    "gamblingEvent": {
+      "homeTeamOdds": 218,
+      "awayTeamOdds": 320,
+      "tieOdds": 355,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1316991"
+    },
     "iceRink": {
       "id": 111,
       "name": "Mikkelin jäähalli",
