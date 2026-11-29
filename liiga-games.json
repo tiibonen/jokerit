@@ -75293,9 +75293,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/hctps/",
     "gamblingEvent": {
-      "homeTeamOdds": 204,
-      "awayTeamOdds": 323,
-      "tieOdds": 395,
+      "homeTeamOdds": 205,
+      "awayTeamOdds": 326,
+      "tieOdds": 400,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1522491"
     },
     "iceRink": {
@@ -77349,7 +77349,7 @@
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
-    "buyTicketsUrl": "https://elippu.net/saipa",
+    "buyTicketsUrl": "https://elippu.net/saipa/53:592?affiliate=ADV",
     "iceRink": {
       "id": 89,
       "name": "Lappeenrannan jäähalli I",
@@ -77781,7 +77781,7 @@
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
-    "buyTicketsUrl": "https://elippu.net/saipa",
+    "buyTicketsUrl": "https://elippu.net/saipa/53:593?affiliate=ADV",
     "iceRink": {
       "id": 89,
       "name": "Lappeenrannan jäähalli I",
