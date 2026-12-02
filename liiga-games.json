@@ -329,6 +329,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:16:46Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -683,6 +684,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:01Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -1000,6 +1002,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:01Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -1205,6 +1208,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:01Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -1585,6 +1589,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:01Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -1964,6 +1969,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:01Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -2418,6 +2424,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:01Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -2702,6 +2709,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -3203,6 +3211,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -3574,6 +3583,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -4022,6 +4032,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -4324,6 +4335,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -4572,6 +4584,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -4966,6 +4979,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -5461,6 +5475,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -5839,6 +5854,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 1
@@ -6116,6 +6132,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 2
@@ -6323,6 +6340,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 2
@@ -6615,6 +6633,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 2
@@ -7063,6 +7082,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 2
@@ -7398,6 +7418,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 2
@@ -7654,6 +7675,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 2
@@ -7983,6 +8005,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 2
@@ -8391,6 +8414,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -8725,6 +8749,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -8973,6 +8998,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -9286,6 +9312,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -9691,6 +9718,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -10144,6 +10172,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -10555,6 +10584,7 @@
       "city": "OULU"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -11117,6 +11147,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -11348,6 +11379,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -11630,6 +11662,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -11992,6 +12025,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -12282,6 +12316,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -12496,6 +12531,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -12795,6 +12831,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -13124,6 +13161,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -13400,6 +13438,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -13725,6 +13764,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -14008,6 +14048,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -14293,6 +14334,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -14541,6 +14583,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -14912,6 +14955,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 3
@@ -15206,6 +15250,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -15495,6 +15540,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -15746,6 +15792,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -16234,6 +16281,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -16513,6 +16561,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -16690,6 +16739,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -16984,6 +17034,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -17314,6 +17365,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -17687,6 +17739,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -17935,6 +17988,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -18376,6 +18430,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -18731,6 +18786,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -18982,6 +19038,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -19455,6 +19512,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -19694,6 +19752,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -20021,6 +20080,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -20483,6 +20543,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -20729,6 +20790,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -20979,6 +21041,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -21331,6 +21394,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -21676,6 +21740,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 4
@@ -21991,6 +22056,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -22238,6 +22304,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -22607,6 +22674,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -22966,6 +23034,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -23208,6 +23277,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -23456,6 +23526,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -23874,6 +23945,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -24157,6 +24229,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -24482,6 +24555,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -24729,6 +24803,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -24977,6 +25052,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:02Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -25508,6 +25584,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -25754,6 +25831,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -26273,6 +26351,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -26684,6 +26763,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -27018,6 +27098,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -27350,6 +27431,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -27707,6 +27789,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 5
@@ -27870,6 +27953,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -28580,6 +28664,7 @@
       "city": "OULU"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -28809,6 +28894,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -29048,6 +29134,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -29366,6 +29453,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -29790,6 +29878,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -30152,6 +30241,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -30486,6 +30576,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -30814,6 +30905,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -31152,6 +31244,7 @@
       "city": "PORI"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -31484,6 +31577,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -31936,6 +32030,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -32186,6 +32281,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -32589,6 +32685,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -32819,6 +32916,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -33239,6 +33337,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 6
@@ -33630,6 +33729,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -33817,6 +33917,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -34132,6 +34233,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -34403,6 +34505,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -34809,6 +34912,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -35101,6 +35205,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -35464,6 +35569,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -35737,6 +35843,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -36115,6 +36222,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -36363,6 +36471,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -36881,6 +36990,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -37289,6 +37399,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -37581,6 +37692,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -38005,6 +38117,7 @@
       "city": "OULU"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -38295,6 +38408,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -38757,6 +38871,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -39102,6 +39217,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -39434,6 +39550,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 7
@@ -39829,6 +39946,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -40112,6 +40230,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -40424,6 +40543,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -40719,6 +40839,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -40973,6 +41094,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -41220,6 +41342,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -41579,6 +41702,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -41811,6 +41935,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -42133,6 +42258,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -42530,6 +42656,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -42860,6 +42987,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -43297,6 +43425,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -43532,6 +43661,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -43781,6 +43911,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -44005,6 +44136,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -44505,6 +44637,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -44817,6 +44950,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -45318,6 +45452,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -45685,6 +45820,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -46170,6 +46306,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -46480,6 +46617,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -46820,6 +46958,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 8
@@ -47234,6 +47373,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -47634,6 +47774,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -48176,6 +48317,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -48666,6 +48808,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -49115,6 +49258,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -49275,6 +49419,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -49605,6 +49750,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -49856,6 +50002,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -50170,6 +50317,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -50425,6 +50573,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -50916,6 +51065,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -51154,6 +51304,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -51487,6 +51638,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -51719,6 +51871,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -52047,6 +52200,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -52207,6 +52361,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -52693,6 +52848,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -52984,6 +53140,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -53229,6 +53386,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -53443,6 +53601,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -53692,6 +53851,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -53940,6 +54100,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 9
@@ -54255,6 +54416,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -54528,6 +54690,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -54844,6 +55007,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -55260,6 +55424,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -55712,6 +55877,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -56072,6 +56238,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -56488,6 +56655,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -56819,6 +56987,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -57145,6 +57314,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -57307,6 +57477,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -57717,6 +57888,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -58126,6 +58298,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -58408,6 +58581,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -58812,6 +58986,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -59271,6 +59446,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -59729,6 +59905,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -60068,6 +60245,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -60394,6 +60572,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -60670,6 +60849,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -60958,6 +61138,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 10
@@ -61297,6 +61478,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -61659,6 +61841,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -62203,6 +62386,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -62622,6 +62806,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -63102,6 +63287,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -63512,6 +63698,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -63840,6 +64027,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -64336,6 +64524,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -64737,6 +64926,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -64977,6 +65167,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -65301,6 +65492,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -65791,6 +65983,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -66239,6 +66432,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -66657,6 +66851,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -66810,6 +67005,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -67101,6 +67297,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -67432,6 +67629,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -67882,6 +68080,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -68301,6 +68500,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 11
@@ -68665,6 +68865,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -69091,6 +69292,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -69373,6 +69575,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 5,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -69655,6 +69858,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -70057,6 +70261,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -70469,6 +70674,7 @@
       "city": "OULU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -70714,6 +70920,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -71049,6 +71256,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -71380,6 +71588,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -71621,6 +71830,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -71954,6 +72164,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -72141,6 +72352,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -72551,6 +72763,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -72842,6 +73055,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -73210,6 +73424,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -73689,6 +73904,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -74106,6 +74322,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -74616,6 +74833,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 4,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -74900,6 +75118,7 @@
       "city": "PORI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -75191,6 +75410,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -75566,6 +75786,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:03Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 12
@@ -75578,13 +75799,185 @@
       "teamId": "292293444:jukurit",
       "teamPlaceholder": null,
       "teamName": "Jukurit",
-      "goals": 0,
+      "goals": 4,
       "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
-      "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 61073544,
+          "scorerPlayer": {
+            "playerId": 61073544,
+            "firstName": "Jacob",
+            "lastName": "Hayhurst"
+          },
+          "logTime": "2026-12-01T14:40:13Z",
+          "winningGoal": false,
+          "gameTime": 330,
+          "period": 1,
+          "eventId": 18,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            33502478,
+            60960731
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 33502478,
+              "firstName": "Jeremi",
+              "lastName": "Tammela"
+            },
+            {
+              "playerId": 60960731,
+              "firstName": "Connor",
+              "lastName": "Ford"
+            }
+          ],
+          "plusPlayerIds": "15 16 26 36 89",
+          "minusPlayerIds": "16 12 11 95 91",
+          "homeTeamScore": 1,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "33502478": 7,
+            "60960731": 7
+          },
+          "goalsSoFarInSeason": 7,
+          "videoClipUrl": "https://videos.liiga.fi/videos/53203792-219d-49b7-9c12-d76e3b68fd69/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/53203792-219d-49b7-9c12-d76e3b68fd69/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/53203792-219d-49b7-9c12-d76e3b68fd69/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 61026835,
+          "scorerPlayer": {
+            "playerId": 61026835,
+            "firstName": "Louis",
+            "lastName": "Boudon"
+          },
+          "logTime": "2026-12-01T14:46:43Z",
+          "winningGoal": false,
+          "gameTime": 503,
+          "period": 1,
+          "eventId": 33,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            60960736,
+            33502478
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 60960736,
+              "firstName": "Justin",
+              "lastName": "Addamo"
+            },
+            {
+              "playerId": 33502478,
+              "firstName": "Jeremi",
+              "lastName": "Tammela"
+            }
+          ],
+          "plusPlayerIds": "29 20 89 53 70",
+          "minusPlayerIds": "4 43 12 95 11",
+          "homeTeamScore": 2,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "33502478": 8,
+            "60960736": 5
+          },
+          "goalsSoFarInSeason": 7,
+          "videoClipUrl": "https://videos.liiga.fi/videos/13ce2a9a-8f44-4958-b62b-4068c869fc0b/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/13ce2a9a-8f44-4958-b62b-4068c869fc0b/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/13ce2a9a-8f44-4958-b62b-4068c869fc0b/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 60960731,
+          "scorerPlayer": {
+            "playerId": 60960731,
+            "firstName": "Connor",
+            "lastName": "Ford"
+          },
+          "logTime": "2026-12-01T15:34:07Z",
+          "winningGoal": true,
+          "gameTime": 1658,
+          "period": 2,
+          "eventId": 77,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            60898910,
+            31508351
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 60898910,
+              "firstName": "Andrej",
+              "lastName": "Sustr"
+            },
+            {
+              "playerId": 31508351,
+              "firstName": "Elias",
+              "lastName": "Ruusu"
+            }
+          ],
+          "plusPlayerIds": "16 29 10 26 36",
+          "minusPlayerIds": "81 44 16 91 15",
+          "homeTeamScore": 3,
+          "awayTeamScore": 1,
+          "assistsSoFarInSeason": {
+            "31508351": 8,
+            "60898910": 24
+          },
+          "goalsSoFarInSeason": 7,
+          "videoClipUrl": "https://videos.liiga.fi/videos/c40a3d8e-bc91-477f-bb3b-ec108e2e1feb/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/c40a3d8e-bc91-477f-bb3b-ec108e2e1feb/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/c40a3d8e-bc91-477f-bb3b-ec108e2e1feb/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 33502478,
+          "scorerPlayer": {
+            "playerId": 33502478,
+            "firstName": "Jeremi",
+            "lastName": "Tammela"
+          },
+          "logTime": "2026-12-01T15:44:44Z",
+          "winningGoal": false,
+          "gameTime": 1998,
+          "period": 2,
+          "eventId": 95,
+          "goalTypes": [
+            "YV"
+          ],
+          "assistantPlayerIds": [
+            61073535,
+            60960731
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 61073535,
+              "firstName": "Jesper",
+              "lastName": "Olofsson"
+            },
+            {
+              "playerId": 60960731,
+              "firstName": "Connor",
+              "lastName": "Ford"
+            }
+          ],
+          "plusPlayerIds": null,
+          "minusPlayerIds": null,
+          "homeTeamScore": 4,
+          "awayTeamScore": 1,
+          "assistsSoFarInSeason": {
+            "60960731": 8,
+            "61073535": 7
+          },
+          "goalsSoFarInSeason": 3,
+          "videoClipUrl": "https://videos.liiga.fi/videos/609fb692-9557-43fc-8b4e-4e8c146e7fa0/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/609fb692-9557-43fc-8b4e-4e8c146e7fa0/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/609fb692-9557-43fc-8b4e-4e8c146e7fa0/thumbnail.jpeg"
+        }
+      ],
+      "powerplayInstances": 3,
+      "powerplayGoals": 1,
+      "shortHandedInstances": 3,
       "shortHandedGoals": 0,
+      "expectedGoals": 2.45,
       "ranking": 4,
       "gameStartDateTime": "2026-12-01T18:30:00+02:00",
       "logos": {
@@ -75598,13 +75991,94 @@
       "teamId": "55786244:hpk",
       "teamPlaceholder": null,
       "teamName": "HPK",
-      "goals": 0,
-      "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
+      "goals": 2,
+      "timeOut": 3366,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 40172010,
+          "scorerPlayer": {
+            "playerId": 40172010,
+            "firstName": "Joonas",
+            "lastName": "Oden"
+          },
+          "logTime": "2026-12-01T15:26:05Z",
+          "winningGoal": false,
+          "gameTime": 1363,
+          "period": 2,
+          "eventId": 64,
+          "goalTypes": [
+            "AV"
+          ],
+          "assistantPlayerIds": [
+            30417647
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 30417647,
+              "firstName": "Olli",
+              "lastName": "Korhonen"
+            }
+          ],
+          "plusPlayerIds": "15 4 5 81",
+          "minusPlayerIds": "27 15 40 10 26",
+          "homeTeamScore": 2,
+          "awayTeamScore": 1,
+          "assistsSoFarInSeason": {
+            "30417647": 10
+          },
+          "goalsSoFarInSeason": 2,
+          "videoClipUrl": "https://videos.liiga.fi/videos/3bab28ff-c763-4216-8761-0e1b9586e301/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/3bab28ff-c763-4216-8761-0e1b9586e301/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/3bab28ff-c763-4216-8761-0e1b9586e301/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 40039427,
+          "scorerPlayer": {
+            "playerId": 40039427,
+            "firstName": "Oliver",
+            "lastName": "Kopiloff"
+          },
+          "logTime": "2026-12-01T16:15:24Z",
+          "winningGoal": false,
+          "gameTime": 2489,
+          "period": 3,
+          "eventId": 123,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            22891255,
+            61073592
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 22891255,
+              "firstName": "Samuli",
+              "lastName": "Piipponen"
+            },
+            {
+              "playerId": 61073592,
+              "firstName": "Hugo",
+              "lastName": "Gabrielson"
+            }
+          ],
+          "plusPlayerIds": "91 16 44 81 15",
+          "minusPlayerIds": "26 36 92 27 96",
+          "homeTeamScore": 4,
+          "awayTeamScore": 2,
+          "assistsSoFarInSeason": {
+            "22891255": 5,
+            "61073592": 7
+          },
+          "goalsSoFarInSeason": 3,
+          "videoClipUrl": "https://videos.liiga.fi/videos/23c9987d-63be-44a0-8c29-fff6e7e50477/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/23c9987d-63be-44a0-8c29-fff6e7e50477/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/23c9987d-63be-44a0-8c29-fff6e7e50477/thumbnail.jpeg"
+        }
+      ],
+      "powerplayInstances": 3,
       "powerplayGoals": 0,
-      "shortHandedInstances": 0,
-      "shortHandedGoals": 0,
+      "shortHandedInstances": 3,
+      "shortHandedGoals": 1,
+      "expectedGoals": 1.74,
       "ranking": 13,
       "gameStartDateTime": "2026-12-01T18:30:00+02:00",
       "logos": {
@@ -75617,7 +76091,7 @@
     "periods": [
       {
         "index": 1,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 2,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 0,
@@ -75625,8 +76099,8 @@
       },
       {
         "index": 2,
-        "homeTeamGoals": 0,
-        "awayTeamGoals": 0,
+        "homeTeamGoals": 2,
+        "awayTeamGoals": 1,
         "category": "NORMAL",
         "startTime": 1200,
         "endTime": 2400
@@ -75634,7 +76108,7 @@
       {
         "index": 3,
         "homeTeamGoals": 0,
-        "awayTeamGoals": 0,
+        "awayTeamGoals": 1,
         "category": "NORMAL",
         "startTime": 2400,
         "endTime": 3600
@@ -75656,18 +76130,19 @@
         "endTime": 3900
       }
     ],
-    "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
-    "ended": false,
-    "gameTime": 0,
+    "finishedType": "ENDED_DURING_REGULAR_GAME_TIME",
+    "started": true,
+    "ended": true,
+    "gameTime": 3600,
+    "spectators": 1931,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/jukurit/",
     "gamblingEvent": {
-      "homeTeamOdds": 225,
-      "awayTeamOdds": 310,
-      "tieOdds": 360,
+      "homeTeamOdds": 100,
+      "awayTeamOdds": 4700,
+      "tieOdds": 2800,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1316991"
     },
     "iceRink": {
@@ -75679,7 +76154,8 @@
       "zip": "50100",
       "city": "MIKKELI"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 3,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -75794,6 +76270,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -75908,6 +76385,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76016,6 +76494,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76130,6 +76609,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76229,9 +76709,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://kookoo.tmtickets.fi/EDP/Event/Index/123?position=19",
     "gamblingEvent": {
-      "homeTeamOdds": 380,
-      "awayTeamOdds": 178,
-      "tieOdds": 440,
+      "homeTeamOdds": 390,
+      "awayTeamOdds": 175,
+      "tieOdds": 450,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1322023"
     },
     "iceRink": {
@@ -76244,6 +76724,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76358,6 +76839,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76472,6 +76954,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76580,6 +77063,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76688,6 +77172,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76796,6 +77281,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -76904,6 +77390,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77012,6 +77499,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77120,6 +77608,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77228,6 +77717,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77336,6 +77826,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77444,6 +77935,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77552,6 +78044,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77660,6 +78153,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77768,6 +78262,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77876,6 +78371,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 13
@@ -77984,6 +78480,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78092,6 +78589,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78200,6 +78698,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78308,6 +78807,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78416,6 +78916,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78524,6 +79025,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78632,6 +79134,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78740,6 +79243,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78848,6 +79352,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -78956,6 +79461,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79064,6 +79570,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79172,6 +79679,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79280,6 +79788,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79388,6 +79897,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79496,6 +80006,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79604,6 +80115,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79712,6 +80224,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79820,6 +80333,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -79928,6 +80442,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -80036,6 +80551,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -80144,6 +80660,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -80252,6 +80769,7 @@
       "city": null
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 14
@@ -80360,6 +80878,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -80468,6 +80987,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -80576,6 +81096,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -80684,6 +81205,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -80792,6 +81314,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -80900,6 +81423,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81008,6 +81532,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81116,6 +81641,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81224,6 +81750,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81332,6 +81859,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81440,6 +81968,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81548,6 +82077,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81656,6 +82186,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81764,6 +82295,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81872,6 +82404,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -81980,6 +82513,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -82088,6 +82622,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -82196,6 +82731,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -82304,6 +82840,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -82412,6 +82949,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -82520,6 +83058,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 15
@@ -82628,6 +83167,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -82736,6 +83276,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -82844,6 +83385,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -82952,6 +83494,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -83060,6 +83603,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -83168,6 +83712,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -83276,6 +83821,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -83384,6 +83930,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -83492,6 +84039,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -83600,6 +84148,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 16
@@ -83708,6 +84257,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -83816,6 +84366,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -83924,6 +84475,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84032,6 +84584,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84140,6 +84693,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84248,6 +84802,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84356,6 +84911,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84464,6 +85020,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84572,6 +85129,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84680,6 +85238,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84788,6 +85347,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -84896,6 +85456,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85004,6 +85565,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85112,6 +85674,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85220,6 +85783,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85328,6 +85892,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85436,6 +86001,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85544,6 +86110,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85652,6 +86219,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85760,6 +86328,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85868,6 +86437,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -85976,6 +86546,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 17
@@ -86084,6 +86655,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -86192,6 +86764,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -86300,6 +86873,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -86408,6 +86982,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -86516,6 +87091,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -86624,6 +87200,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -86732,6 +87309,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -86840,6 +87418,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -86948,6 +87527,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87056,6 +87636,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87164,6 +87745,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87272,6 +87854,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87380,6 +87963,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87488,6 +88072,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87596,6 +88181,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87704,6 +88290,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87812,6 +88399,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -87920,6 +88508,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -88028,6 +88617,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -88136,6 +88726,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -88244,6 +88835,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -88352,6 +88944,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -88460,6 +89053,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -88568,6 +89162,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 18
@@ -88676,6 +89271,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -88784,6 +89380,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -88892,6 +89489,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89000,6 +89598,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89108,6 +89707,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89216,6 +89816,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89324,6 +89925,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89432,6 +90034,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89540,6 +90143,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89648,6 +90252,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89756,6 +90361,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89864,6 +90470,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -89972,6 +90579,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -90080,6 +90688,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -90188,6 +90797,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -90296,6 +90906,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -90404,6 +91015,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -90512,6 +91124,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -90620,6 +91233,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -90728,6 +91342,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:05Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 19
@@ -90836,6 +91451,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -90944,6 +91560,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91052,6 +91669,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91160,6 +91778,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91268,6 +91887,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91376,6 +91996,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91484,6 +92105,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91592,6 +92214,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91700,6 +92323,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91808,6 +92432,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -91916,6 +92541,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92024,6 +92650,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92132,6 +92759,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92240,6 +92868,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92348,6 +92977,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92456,6 +93086,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92564,6 +93195,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92672,6 +93304,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92780,6 +93413,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92888,6 +93522,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -92996,6 +93631,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 20
@@ -93104,6 +93740,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -93212,6 +93849,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -93320,6 +93958,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -93428,6 +94067,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -93536,6 +94176,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -93644,6 +94285,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -93752,6 +94394,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -93860,6 +94503,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:09Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -93968,6 +94612,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94076,6 +94721,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94184,6 +94830,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94292,6 +94939,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94400,6 +95048,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94508,6 +95157,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94616,6 +95266,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94724,6 +95375,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94832,6 +95484,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -94940,6 +95593,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -95048,6 +95702,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -95156,6 +95811,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -95264,6 +95920,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -95372,6 +96029,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 21
@@ -95480,6 +96138,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -95588,6 +96247,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -95696,6 +96356,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -95804,6 +96465,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -95912,6 +96574,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96020,6 +96683,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96128,6 +96792,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96236,6 +96901,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96344,6 +97010,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96452,6 +97119,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96560,6 +97228,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96668,6 +97337,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96776,6 +97446,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96884,6 +97555,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -96992,6 +97664,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97100,6 +97773,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97208,6 +97882,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97316,6 +97991,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97424,6 +98100,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97532,6 +98209,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97640,6 +98318,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97748,6 +98427,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97856,6 +98536,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 22
@@ -97964,6 +98645,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98072,6 +98754,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98180,6 +98863,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98288,6 +98972,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98396,6 +99081,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98504,6 +99190,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98612,6 +99299,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98720,6 +99408,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98828,6 +99517,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -98936,6 +99626,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99044,6 +99735,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99152,6 +99844,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99260,6 +99953,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99368,6 +100062,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99476,6 +100171,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:10Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99584,6 +100280,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99692,6 +100389,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99800,6 +100498,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -99908,6 +100607,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -100016,6 +100716,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -100124,6 +100825,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -100232,6 +100934,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -100340,6 +101043,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 23
@@ -100448,6 +101152,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -100556,6 +101261,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -100664,6 +101370,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -100772,6 +101479,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -100880,6 +101588,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -100988,6 +101697,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101096,6 +101806,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101204,6 +101915,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101312,6 +102024,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:04Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101420,6 +102133,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101528,6 +102242,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101636,6 +102351,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101744,6 +102460,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101852,6 +102569,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -101960,6 +102678,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102068,6 +102787,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102176,6 +102896,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102284,6 +103005,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102392,6 +103114,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102500,6 +103223,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102608,6 +103332,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102716,6 +103441,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102824,6 +103550,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 24
@@ -102932,6 +103659,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103040,6 +103768,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103148,6 +103877,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103256,6 +103986,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103364,6 +104095,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103472,6 +104204,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103580,6 +104313,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103688,6 +104422,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103796,6 +104531,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -103904,6 +104640,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104012,6 +104749,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104120,6 +104858,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104228,6 +104967,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104336,6 +105076,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104444,6 +105185,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104552,6 +105294,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104660,6 +105403,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104768,6 +105512,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104876,6 +105621,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -104984,6 +105730,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:11Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -105092,6 +105839,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 25
@@ -105200,6 +105948,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -105308,6 +106057,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -105416,6 +106166,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -105524,6 +106275,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -105632,6 +106384,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -105740,6 +106493,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -105848,6 +106602,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -105956,6 +106711,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106064,6 +106820,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106172,6 +106929,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106280,6 +107038,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106388,6 +107147,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106496,6 +107256,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106604,6 +107365,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106712,6 +107474,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106820,6 +107583,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -106928,6 +107692,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -107036,6 +107801,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -107144,6 +107910,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -107252,6 +108019,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -107360,6 +108128,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 26
@@ -107468,6 +108237,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -107576,6 +108346,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -107684,6 +108455,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -107792,6 +108564,7 @@
       "city": "LAHTI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -107900,6 +108673,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108008,6 +108782,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108116,6 +108891,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108224,6 +109000,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108332,6 +109109,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108440,6 +109218,7 @@
       "city": "RAUMA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108548,6 +109327,7 @@
       "city": "MIKKELI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108656,6 +109436,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108764,6 +109545,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108872,6 +109654,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -108980,6 +109763,7 @@
       "city": "HÄMEENLINNA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -109088,6 +109872,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:12Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -109196,6 +109981,7 @@
       "city": "KOUVOLA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -109304,6 +110090,7 @@
       "city": "LAPPEENRANTA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -109412,6 +110199,7 @@
       "city": "VAASA"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -109520,6 +110308,7 @@
       "city": "PORI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -109628,6 +110417,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 27
@@ -109736,6 +110526,7 @@
       "city": "JYVÄSKYLÄ"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 28
@@ -109844,6 +110635,7 @@
       "city": "KUOPIO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 28
@@ -109952,6 +110744,7 @@
       "city": "ESPOO"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 28
@@ -110060,6 +110853,7 @@
       "city": "OULU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 28
@@ -110168,6 +110962,7 @@
       "city": "TURKU"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 28
@@ -110276,6 +111071,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 28
@@ -110384,6 +111180,7 @@
       "city": "TAMPERE"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 28
@@ -110492,6 +111289,7 @@
       "city": "HELSINKI"
     },
     "currentPeriod": 0,
+    "cacheUpdateDate": "2026-06-02T08:20:13Z",
     "stale": false,
     "serie": "RUNKOSARJA",
     "gameWeek": 28
