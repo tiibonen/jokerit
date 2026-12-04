@@ -78876,13 +78876,82 @@
       "teamId": "292293444:jukurit",
       "teamPlaceholder": null,
       "teamName": "Jukurit",
-      "goals": 0,
+      "goals": 2,
       "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 61073544,
+          "scorerPlayer": {
+            "playerId": 61073544,
+            "firstName": "Jacob",
+            "lastName": "Hayhurst"
+          },
+          "logTime": "2026-12-04T14:36:21Z",
+          "winningGoal": false,
+          "gameTime": 57,
+          "period": 1,
+          "eventId": 13,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            33502478,
+            60960731
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 33502478,
+              "firstName": "Jeremi",
+              "lastName": "Tammela"
+            },
+            {
+              "playerId": 60960731,
+              "firstName": "Connor",
+              "lastName": "Ford"
+            }
+          ],
+          "plusPlayerIds": "93 16 70 89 15",
+          "minusPlayerIds": "55 14 11 28 10",
+          "homeTeamScore": 1,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "33502478": 9,
+            "60960731": 9
+          },
+          "goalsSoFarInSeason": 8,
+          "videoClipUrl": "https://videos.liiga.fi/videos/d3e6ee42-baf9-43e6-b8eb-767f5d87e3bc/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/d3e6ee42-baf9-43e6-b8eb-767f5d87e3bc/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/d3e6ee42-baf9-43e6-b8eb-767f5d87e3bc/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 61026835,
+          "scorerPlayer": {
+            "playerId": 61026835,
+            "firstName": "Louis",
+            "lastName": "Boudon"
+          },
+          "logTime": "2026-12-04T16:40:34Z",
+          "winningGoal": false,
+          "gameTime": 3003,
+          "period": 3,
+          "eventId": 192,
+          "goalTypes": [],
+          "assistantPlayerIds": [],
+          "assistantPlayers": [],
+          "plusPlayerIds": "5 40 10 20 29",
+          "minusPlayerIds": "14 92 22 34 62",
+          "homeTeamScore": 2,
+          "awayTeamScore": 3,
+          "assistsSoFarInSeason": {},
+          "goalsSoFarInSeason": 8,
+          "videoClipUrl": "https://videos.liiga.fi/videos/fe6e280e-2f18-4923-a8a0-8545cf7f3bbd/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/fe6e280e-2f18-4923-a8a0-8545cf7f3bbd/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/fe6e280e-2f18-4923-a8a0-8545cf7f3bbd/thumbnail.jpeg"
+        }
+      ],
+      "powerplayInstances": 3,
       "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "shortHandedInstances": 5,
       "shortHandedGoals": 0,
+      "expectedGoals": 1.75,
       "ranking": 4,
       "gameStartDateTime": "2026-12-04T18:30:00+02:00",
       "logos": {
@@ -78896,13 +78965,210 @@
       "teamId": "933686567:saipa",
       "teamPlaceholder": null,
       "teamName": "SaiPa",
-      "goals": 0,
+      "goals": 5,
       "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
-      "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 60954318,
+          "scorerPlayer": {
+            "playerId": 60954318,
+            "firstName": "Anze",
+            "lastName": "Zezelj"
+          },
+          "logTime": "2026-12-04T14:47:09Z",
+          "winningGoal": false,
+          "gameTime": 393,
+          "period": 1,
+          "eventId": 45,
+          "goalTypes": [],
+          "assistantPlayerIds": [],
+          "assistantPlayers": [],
+          "plusPlayerIds": "62 2 34 92 50",
+          "minusPlayerIds": "27 92 28 26 36",
+          "homeTeamScore": 1,
+          "awayTeamScore": 1,
+          "assistsSoFarInSeason": {},
+          "goalsSoFarInSeason": 1,
+          "videoClipUrl": "https://videos.liiga.fi/videos/06270f74-8a9f-479f-a98a-d7de58218038/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/06270f74-8a9f-479f-a98a-d7de58218038/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/06270f74-8a9f-479f-a98a-d7de58218038/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 31835642,
+          "scorerPlayer": {
+            "playerId": 31835642,
+            "firstName": "Aarne",
+            "lastName": "Intonen"
+          },
+          "logTime": "2026-12-04T14:50:04Z",
+          "winningGoal": false,
+          "gameTime": 531,
+          "period": 1,
+          "eventId": 50,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            40005621,
+            61073563
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 40005621,
+              "firstName": "Santeri",
+              "lastName": "Airola"
+            },
+            {
+              "playerId": 61073563,
+              "firstName": "Einar",
+              "lastName": "Emanuelsson"
+            }
+          ],
+          "plusPlayerIds": "6 7 10 28 11",
+          "minusPlayerIds": "36 15 92 27 26",
+          "homeTeamScore": 1,
+          "awayTeamScore": 2,
+          "assistsSoFarInSeason": {
+            "40005621": 17,
+            "61073563": 8
+          },
+          "goalsSoFarInSeason": 8,
+          "videoClipUrl": "https://videos.liiga.fi/videos/7b0d71c9-a721-45db-924f-e742e4921cc9/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/7b0d71c9-a721-45db-924f-e742e4921cc9/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/7b0d71c9-a721-45db-924f-e742e4921cc9/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 32935871,
+          "scorerPlayer": {
+            "playerId": 32935871,
+            "firstName": "Miro",
+            "lastName": "Tauslahti"
+          },
+          "logTime": "2026-12-04T15:32:33Z",
+          "winningGoal": true,
+          "gameTime": 1328,
+          "period": 2,
+          "eventId": 92,
+          "goalTypes": [
+            "YV"
+          ],
+          "assistantPlayerIds": [
+            27900714,
+            33502782
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 27900714,
+              "firstName": "Petrus",
+              "lastName": "Palmu"
+            },
+            {
+              "playerId": 33502782,
+              "firstName": "Kari",
+              "lastName": "Piiroinen"
+            }
+          ],
+          "plusPlayerIds": null,
+          "minusPlayerIds": null,
+          "homeTeamScore": 1,
+          "awayTeamScore": 3,
+          "assistsSoFarInSeason": {
+            "27900714": 6,
+            "33502782": 2
+          },
+          "goalsSoFarInSeason": 4,
+          "videoClipUrl": "https://videos.liiga.fi/videos/a3197ee8-881d-4924-9f62-c3e6d9f64db3/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/a3197ee8-881d-4924-9f62-c3e6d9f64db3/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/a3197ee8-881d-4924-9f62-c3e6d9f64db3/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 32935871,
+          "scorerPlayer": {
+            "playerId": 32935871,
+            "firstName": "Miro",
+            "lastName": "Tauslahti"
+          },
+          "logTime": "2026-12-04T16:45:18Z",
+          "winningGoal": false,
+          "gameTime": 3197,
+          "period": 3,
+          "eventId": 201,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            30434484,
+            60960420
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 30434484,
+              "firstName": "Mikko",
+              "lastName": "Perttu"
+            },
+            {
+              "playerId": 60960420,
+              "firstName": "Brian",
+              "lastName": "Kramer"
+            }
+          ],
+          "plusPlayerIds": "2 50 92 34 62",
+          "minusPlayerIds": "26 36 15 16 89",
+          "homeTeamScore": 2,
+          "awayTeamScore": 4,
+          "assistsSoFarInSeason": {
+            "30434484": 11,
+            "60960420": 14
+          },
+          "goalsSoFarInSeason": 5,
+          "videoClipUrl": "https://videos.liiga.fi/videos/1455d2f0-fc67-4ca6-a3a4-e632d9fb40c4/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/1455d2f0-fc67-4ca6-a3a4-e632d9fb40c4/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/1455d2f0-fc67-4ca6-a3a4-e632d9fb40c4/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 61073566,
+          "scorerPlayer": {
+            "playerId": 61073566,
+            "firstName": "Nicholas",
+            "lastName": "Zabaneh"
+          },
+          "logTime": "2026-12-04T16:48:40Z",
+          "winningGoal": false,
+          "gameTime": 3241,
+          "period": 3,
+          "eventId": 210,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            25556746,
+            27900714
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 25556746,
+              "firstName": "Miikka",
+              "lastName": "Salomäki"
+            },
+            {
+              "playerId": 27900714,
+              "firstName": "Petrus",
+              "lastName": "Palmu"
+            }
+          ],
+          "plusPlayerIds": "41 6 7 15 52",
+          "minusPlayerIds": "40 5 16 89 15",
+          "homeTeamScore": 2,
+          "awayTeamScore": 5,
+          "assistsSoFarInSeason": {
+            "25556746": 3,
+            "27900714": 7
+          },
+          "goalsSoFarInSeason": 5,
+          "videoClipUrl": "https://videos.liiga.fi/videos/fd57f254-98fe-4a77-a2ab-d9d69fa83450/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/fd57f254-98fe-4a77-a2ab-d9d69fa83450/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/fd57f254-98fe-4a77-a2ab-d9d69fa83450/thumbnail.jpeg"
+        }
+      ],
+      "powerplayInstances": 5,
+      "powerplayGoals": 1,
+      "shortHandedInstances": 3,
       "shortHandedGoals": 0,
+      "expectedGoals": 3.95,
       "ranking": 2,
       "gameStartDateTime": "2026-12-04T18:30:00+02:00",
       "logos": {
@@ -78915,8 +79181,8 @@
     "periods": [
       {
         "index": 1,
-        "homeTeamGoals": 0,
-        "awayTeamGoals": 0,
+        "homeTeamGoals": 1,
+        "awayTeamGoals": 2,
         "category": "NORMAL",
         "startTime": 0,
         "endTime": 1200
@@ -78924,15 +79190,15 @@
       {
         "index": 2,
         "homeTeamGoals": 0,
-        "awayTeamGoals": 0,
+        "awayTeamGoals": 1,
         "category": "NORMAL",
         "startTime": 1200,
         "endTime": 2400
       },
       {
         "index": 3,
-        "homeTeamGoals": 0,
-        "awayTeamGoals": 0,
+        "homeTeamGoals": 1,
+        "awayTeamGoals": 2,
         "category": "NORMAL",
         "startTime": 2400,
         "endTime": 3600
@@ -78954,18 +79220,19 @@
         "endTime": 3900
       }
     ],
-    "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
-    "ended": false,
-    "gameTime": 0,
+    "finishedType": "ENDED_DURING_REGULAR_GAME_TIME",
+    "started": true,
+    "ended": true,
+    "gameTime": 3600,
+    "spectators": 3032,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/jukurit/",
     "gamblingEvent": {
-      "homeTeamOdds": 306,
-      "awayTeamOdds": 222,
-      "tieOdds": 375,
+      "homeTeamOdds": 4800,
+      "awayTeamOdds": 100,
+      "tieOdds": 4800,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332575"
     },
     "iceRink": {
@@ -78977,7 +79244,7 @@
       "zip": "50100",
       "city": "MIKKELI"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 3,
     "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -78991,13 +79258,128 @@
       "teamId": "626537494:sport",
       "teamPlaceholder": null,
       "teamName": "Sport",
-      "goals": 0,
+      "goals": 3,
       "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
-      "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 34254136,
+          "scorerPlayer": {
+            "playerId": 34254136,
+            "firstName": "Charles",
+            "lastName": "Bertrand"
+          },
+          "logTime": "2026-12-04T14:53:10Z",
+          "winningGoal": false,
+          "gameTime": 797,
+          "period": 1,
+          "eventId": 57,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            60464071,
+            28948856
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 60464071,
+              "firstName": "Samuel",
+              "lastName": "Timonen"
+            },
+            {
+              "playerId": 28948856,
+              "firstName": "Anton",
+              "lastName": "Stråka"
+            }
+          ],
+          "plusPlayerIds": "18 3 62 8 12",
+          "minusPlayerIds": "54 97 17 86 22",
+          "homeTeamScore": 1,
+          "awayTeamScore": 1,
+          "assistsSoFarInSeason": {
+            "28948856": 2,
+            "60464071": 1
+          },
+          "goalsSoFarInSeason": 2,
+          "videoClipUrl": "https://videos.liiga.fi/videos/b1ce3eca-d6f2-462a-b8da-776ae8b5d04d/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/b1ce3eca-d6f2-462a-b8da-776ae8b5d04d/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/b1ce3eca-d6f2-462a-b8da-776ae8b5d04d/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 31896306,
+          "scorerPlayer": {
+            "playerId": 31896306,
+            "firstName": "Viljami",
+            "lastName": "Nieminen"
+          },
+          "logTime": "2026-12-04T16:28:44Z",
+          "winningGoal": false,
+          "gameTime": 2801,
+          "period": 3,
+          "eventId": 275,
+          "goalTypes": [
+            "YV"
+          ],
+          "assistantPlayerIds": [
+            60351425,
+            22805092
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 60351425,
+              "firstName": "Simon",
+              "lastName": "Åkerström"
+            },
+            {
+              "playerId": 22805092,
+              "firstName": "Oula",
+              "lastName": "Palve"
+            }
+          ],
+          "plusPlayerIds": null,
+          "minusPlayerIds": null,
+          "homeTeamScore": 2,
+          "awayTeamScore": 1,
+          "assistsSoFarInSeason": {
+            "22805092": 10,
+            "60351425": 12
+          },
+          "goalsSoFarInSeason": 9,
+          "videoClipUrl": "https://videos.liiga.fi/videos/9b743e5f-f4e9-4b57-acd5-afa40627e2ee/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/9b743e5f-f4e9-4b57-acd5-afa40627e2ee/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/9b743e5f-f4e9-4b57-acd5-afa40627e2ee/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 34254136,
+          "scorerPlayer": {
+            "playerId": 34254136,
+            "firstName": "Charles",
+            "lastName": "Bertrand"
+          },
+          "logTime": "2026-12-04T17:04:54Z",
+          "winningGoal": true,
+          "gameTime": 3900,
+          "period": 5,
+          "eventId": 392,
+          "goalTypes": [
+            "VL"
+          ],
+          "assistantPlayerIds": [],
+          "assistantPlayers": [],
+          "plusPlayerIds": null,
+          "minusPlayerIds": null,
+          "homeTeamScore": 2,
+          "awayTeamScore": 2,
+          "assistsSoFarInSeason": {},
+          "goalsSoFarInSeason": 0,
+          "videoClipUrl": null,
+          "videoClipPlaylistUrl": null,
+          "videoThumbnailUrl": null
+        }
+      ],
+      "powerplayInstances": 4,
+      "powerplayGoals": 1,
+      "shortHandedInstances": 2,
       "shortHandedGoals": 0,
+      "expectedGoals": 3.34,
       "ranking": 15,
       "gameStartDateTime": "2026-12-04T18:30:00+02:00",
       "logos": {
@@ -79011,13 +79393,103 @@
       "teamId": "859884935:kalpa",
       "teamPlaceholder": null,
       "teamName": "KalPa",
-      "goals": 0,
-      "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
-      "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "goals": 2,
+      "timeOut": 3508,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 27471447,
+          "scorerPlayer": {
+            "playerId": 27471447,
+            "firstName": "Aleksi",
+            "lastName": "Klemetti"
+          },
+          "logTime": "2026-12-04T14:41:46Z",
+          "winningGoal": false,
+          "gameTime": 417,
+          "period": 1,
+          "eventId": 36,
+          "goalTypes": [
+            "YV"
+          ],
+          "assistantPlayerIds": [
+            25461491,
+            24725109
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 25461491,
+              "firstName": "Jonne",
+              "lastName": "Tammela"
+            },
+            {
+              "playerId": 24725109,
+              "firstName": "Lasse",
+              "lastName": "Lappalainen"
+            }
+          ],
+          "plusPlayerIds": null,
+          "minusPlayerIds": null,
+          "homeTeamScore": 0,
+          "awayTeamScore": 1,
+          "assistsSoFarInSeason": {
+            "24725109": 5,
+            "25461491": 4
+          },
+          "goalsSoFarInSeason": 8,
+          "videoClipUrl": "https://videos.liiga.fi/videos/82bff290-7383-4274-92ef-652de31189e8/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/82bff290-7383-4274-92ef-652de31189e8/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/82bff290-7383-4274-92ef-652de31189e8/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 22895620,
+          "scorerPlayer": {
+            "playerId": 22895620,
+            "firstName": "Jesper",
+            "lastName": "Piitulainen"
+          },
+          "logTime": "2026-12-04T16:52:17Z",
+          "winningGoal": false,
+          "gameTime": 3590,
+          "period": 3,
+          "eventId": 369,
+          "goalTypes": [
+            "IM"
+          ],
+          "assistantPlayerIds": [
+            24338350,
+            33866651
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 24338350,
+              "firstName": "Teemu",
+              "lastName": "Hartikainen"
+            },
+            {
+              "playerId": 33866651,
+              "firstName": "Konsta",
+              "lastName": "Kapanen"
+            }
+          ],
+          "plusPlayerIds": "42 70 8 54 28 12",
+          "minusPlayerIds": "16 86 55 89 28",
+          "homeTeamScore": 2,
+          "awayTeamScore": 2,
+          "assistsSoFarInSeason": {
+            "24338350": 6,
+            "33866651": 12
+          },
+          "goalsSoFarInSeason": 4,
+          "videoClipUrl": "https://videos.liiga.fi/videos/2565a272-e4fb-41da-8ffb-70f50ab00914/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/2565a272-e4fb-41da-8ffb-70f50ab00914/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/2565a272-e4fb-41da-8ffb-70f50ab00914/thumbnail.jpeg"
+        }
+      ],
+      "powerplayInstances": 2,
+      "powerplayGoals": 1,
+      "shortHandedInstances": 4,
       "shortHandedGoals": 0,
+      "expectedGoals": 3.53,
       "ranking": 14,
       "gameStartDateTime": "2026-12-04T18:30:00+02:00",
       "logos": {
@@ -79030,8 +79502,8 @@
     "periods": [
       {
         "index": 1,
-        "homeTeamGoals": 0,
-        "awayTeamGoals": 0,
+        "homeTeamGoals": 1,
+        "awayTeamGoals": 1,
         "category": "NORMAL",
         "startTime": 0,
         "endTime": 1200
@@ -79046,8 +79518,8 @@
       },
       {
         "index": 3,
-        "homeTeamGoals": 0,
-        "awayTeamGoals": 0,
+        "homeTeamGoals": 1,
+        "awayTeamGoals": 1,
         "category": "NORMAL",
         "startTime": 2400,
         "endTime": 3600
@@ -79062,25 +79534,26 @@
       },
       {
         "index": 5,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 1,
         "awayTeamGoals": 0,
         "category": "WINNING_SHOT_COMPETITION",
         "startTime": 3900,
         "endTime": 3900
       }
     ],
-    "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
-    "ended": false,
-    "gameTime": 0,
+    "finishedType": "ENDED_DURING_WINNING_SHOT_COMPETITION",
+    "started": true,
+    "ended": true,
+    "gameTime": 3900,
+    "spectators": 3203,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://vaasansport.tmtickets.fi",
     "gamblingEvent": {
-      "homeTeamOdds": 252,
-      "awayTeamOdds": 260,
-      "tieOdds": 385,
+      "homeTeamOdds": 108,
+      "awayTeamOdds": 4200,
+      "tieOdds": 825,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332581"
     },
     "iceRink": {
@@ -79092,7 +79565,7 @@
       "zip": "65350",
       "city": "VAASA"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 5,
     "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -79106,13 +79579,101 @@
       "teamId": "651304385:tps",
       "teamPlaceholder": null,
       "teamName": "TPS",
-      "goals": 0,
+      "goals": 2,
       "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
-      "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 31886905,
+          "scorerPlayer": {
+            "playerId": 31886905,
+            "firstName": "Sisu",
+            "lastName": "Yliniemi"
+          },
+          "logTime": "2026-12-04T14:44:39Z",
+          "winningGoal": true,
+          "gameTime": 210,
+          "period": 1,
+          "eventId": 25,
+          "goalTypes": [
+            "YV"
+          ],
+          "assistantPlayerIds": [
+            61029234,
+            60799830
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 61029234,
+              "firstName": "Alexis",
+              "lastName": "Binner"
+            },
+            {
+              "playerId": 60799830,
+              "firstName": "Lukas",
+              "lastName": "Wernblom"
+            }
+          ],
+          "plusPlayerIds": null,
+          "minusPlayerIds": null,
+          "homeTeamScore": 1,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "60799830": 12,
+            "61029234": 9
+          },
+          "goalsSoFarInSeason": 7,
+          "videoClipUrl": "https://videos.liiga.fi/videos/20c1f66b-a1d7-4ad9-b0cc-61ebe3951660/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/20c1f66b-a1d7-4ad9-b0cc-61ebe3951660/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/20c1f66b-a1d7-4ad9-b0cc-61ebe3951660/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 61029234,
+          "scorerPlayer": {
+            "playerId": 61029234,
+            "firstName": "Alexis",
+            "lastName": "Binner"
+          },
+          "logTime": "2026-12-04T15:39:27Z",
+          "winningGoal": false,
+          "gameTime": 1641,
+          "period": 2,
+          "eventId": 87,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            61081277,
+            27752328
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 61081277,
+              "firstName": "Lukas",
+              "lastName": "Haudum"
+            },
+            {
+              "playerId": 27752328,
+              "firstName": "Otto",
+              "lastName": "Paajanen"
+            }
+          ],
+          "plusPlayerIds": "2 13 61 97 24",
+          "minusPlayerIds": "80 47 10 55 34",
+          "homeTeamScore": 2,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "27752328": 8,
+            "61081277": 17
+          },
+          "goalsSoFarInSeason": 2,
+          "videoClipUrl": "https://videos.liiga.fi/videos/a354e8f5-59d8-4c33-acb4-0ea486931258/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/a354e8f5-59d8-4c33-acb4-0ea486931258/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/a354e8f5-59d8-4c33-acb4-0ea486931258/thumbnail.jpeg"
+        }
+      ],
+      "powerplayInstances": 4,
+      "powerplayGoals": 1,
+      "shortHandedInstances": 1,
       "shortHandedGoals": 0,
+      "expectedGoals": 3.3,
       "ranking": 8,
       "gameStartDateTime": "2026-12-04T18:30:00+02:00",
       "logos": {
@@ -79127,12 +79688,41 @@
       "teamPlaceholder": null,
       "teamName": "Ässät",
       "goals": 0,
-      "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
+      "timeOut": 3434,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 33562188,
+          "scorerPlayer": {
+            "playerId": 33562188,
+            "firstName": "Patrik",
+            "lastName": "Juhola"
+          },
+          "logTime": "2026-12-04T14:52:24Z",
+          "winningGoal": false,
+          "gameTime": 444,
+          "period": 1,
+          "eventId": 38,
+          "goalTypes": [
+            "RL0"
+          ],
+          "assistantPlayerIds": [],
+          "assistantPlayers": [],
+          "plusPlayerIds": "",
+          "minusPlayerIds": "",
+          "homeTeamScore": 1,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {},
+          "goalsSoFarInSeason": 0,
+          "videoClipUrl": null,
+          "videoClipPlaylistUrl": null,
+          "videoThumbnailUrl": null
+        }
+      ],
+      "powerplayInstances": 1,
       "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "shortHandedInstances": 4,
       "shortHandedGoals": 0,
+      "expectedGoals": 3.42,
       "ranking": 7,
       "gameStartDateTime": "2026-12-04T18:30:00+02:00",
       "logos": {
@@ -79145,7 +79735,7 @@
     "periods": [
       {
         "index": 1,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 1,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 0,
@@ -79153,7 +79743,7 @@
       },
       {
         "index": 2,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 1,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 1200,
@@ -79184,18 +79774,19 @@
         "endTime": 3900
       }
     ],
-    "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
-    "ended": false,
-    "gameTime": 0,
+    "finishedType": "ENDED_DURING_REGULAR_GAME_TIME",
+    "started": true,
+    "ended": true,
+    "gameTime": 3600,
+    "spectators": 7418,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/hctps/",
     "gamblingEvent": {
-      "homeTeamOdds": 211,
-      "awayTeamOdds": 320,
-      "tieOdds": 390,
+      "homeTeamOdds": 100,
+      "awayTeamOdds": 4700,
+      "tieOdds": 3200,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332578"
     },
     "iceRink": {
@@ -79207,7 +79798,7 @@
       "zip": "20210",
       "city": "TURKU"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 3,
     "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -79221,13 +79812,257 @@
       "teamId": "624554857:lukko",
       "teamPlaceholder": null,
       "teamName": "Lukko",
-      "goals": 0,
+      "goals": 6,
       "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
-      "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 60360584,
+          "scorerPlayer": {
+            "playerId": 60360584,
+            "firstName": "Daniil",
+            "lastName": "Trakht"
+          },
+          "logTime": "2026-12-04T16:36:36Z",
+          "winningGoal": true,
+          "gameTime": 1628,
+          "period": 2,
+          "eventId": 85,
+          "goalTypes": [
+            "YV"
+          ],
+          "assistantPlayerIds": [
+            25126574,
+            60960461
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 25126574,
+              "firstName": "Mikael",
+              "lastName": "Ruohomaa"
+            },
+            {
+              "playerId": 60960461,
+              "firstName": "Alex",
+              "lastName": "Beaucage"
+            }
+          ],
+          "plusPlayerIds": null,
+          "minusPlayerIds": null,
+          "homeTeamScore": 1,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "25126574": 8,
+            "60960461": 12
+          },
+          "goalsSoFarInSeason": 3,
+          "videoClipUrl": "https://videos.liiga.fi/videos/0d22c681-9e94-43d7-b841-20658d7beaab/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/0d22c681-9e94-43d7-b841-20658d7beaab/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/0d22c681-9e94-43d7-b841-20658d7beaab/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 40140739,
+          "scorerPlayer": {
+            "playerId": 40140739,
+            "firstName": "Rasmus",
+            "lastName": "Kumpulainen"
+          },
+          "logTime": "2026-12-04T16:41:59Z",
+          "winningGoal": false,
+          "gameTime": 1785,
+          "period": 2,
+          "eventId": 96,
+          "goalTypes": [
+            "YV"
+          ],
+          "assistantPlayerIds": [
+            27023853,
+            61073531
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 27023853,
+              "firstName": "Aleksi",
+              "lastName": "Saarela"
+            },
+            {
+              "playerId": 61073531,
+              "firstName": "Felix",
+              "lastName": "Robert"
+            }
+          ],
+          "plusPlayerIds": null,
+          "minusPlayerIds": null,
+          "homeTeamScore": 2,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "27023853": 12,
+            "61073531": 14
+          },
+          "goalsSoFarInSeason": 1,
+          "videoClipUrl": "https://videos.liiga.fi/videos/b0029ead-e14a-4a1a-8974-2080155d8b34/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/b0029ead-e14a-4a1a-8974-2080155d8b34/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/b0029ead-e14a-4a1a-8974-2080155d8b34/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 60960461,
+          "scorerPlayer": {
+            "playerId": 60960461,
+            "firstName": "Alex",
+            "lastName": "Beaucage"
+          },
+          "logTime": "2026-12-04T16:43:41Z",
+          "winningGoal": false,
+          "gameTime": 1828,
+          "period": 2,
+          "eventId": 100,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            60351426,
+            32033595
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 60351426,
+              "firstName": "Jakob",
+              "lastName": "Stenqvist"
+            },
+            {
+              "playerId": 32033595,
+              "firstName": "Peetro",
+              "lastName": "Seppälä"
+            }
+          ],
+          "plusPlayerIds": "18 93 9 16 27",
+          "minusPlayerIds": "11 59 62 21 25",
+          "homeTeamScore": 3,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "32033595": 6,
+            "60351426": 16
+          },
+          "goalsSoFarInSeason": 10,
+          "videoClipUrl": "https://videos.liiga.fi/videos/b08ac7a7-dad1-4c7b-b1e4-71a29cc97bf4/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/b08ac7a7-dad1-4c7b-b1e4-71a29cc97bf4/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/b08ac7a7-dad1-4c7b-b1e4-71a29cc97bf4/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 27023853,
+          "scorerPlayer": {
+            "playerId": 27023853,
+            "firstName": "Aleksi",
+            "lastName": "Saarela"
+          },
+          "logTime": "2026-12-04T17:26:48Z",
+          "winningGoal": false,
+          "gameTime": 2687,
+          "period": 3,
+          "eventId": 141,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            32300435,
+            40140739
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 32300435,
+              "firstName": "Jasper",
+              "lastName": "Valtanen"
+            },
+            {
+              "playerId": 40140739,
+              "firstName": "Rasmus",
+              "lastName": "Kumpulainen"
+            }
+          ],
+          "plusPlayerIds": "44 96 95 91 87",
+          "minusPlayerIds": "73 21 93 31 26",
+          "homeTeamScore": 4,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "32300435": 1,
+            "40140739": 3
+          },
+          "goalsSoFarInSeason": 6,
+          "videoClipUrl": "https://videos.liiga.fi/videos/5abfca40-661f-495c-be0e-9fe04b457cbf/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/5abfca40-661f-495c-be0e-9fe04b457cbf/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/5abfca40-661f-495c-be0e-9fe04b457cbf/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 32033595,
+          "scorerPlayer": {
+            "playerId": 32033595,
+            "firstName": "Peetro",
+            "lastName": "Seppälä"
+          },
+          "logTime": "2026-12-04T17:33:13Z",
+          "winningGoal": false,
+          "gameTime": 2803,
+          "period": 3,
+          "eventId": 155,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            27023853
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 27023853,
+              "firstName": "Aleksi",
+              "lastName": "Saarela"
+            }
+          ],
+          "plusPlayerIds": "95 87 91 9 27",
+          "minusPlayerIds": "73 31 9 26 93",
+          "homeTeamScore": 5,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "27023853": 13
+          },
+          "goalsSoFarInSeason": 3,
+          "videoClipUrl": "https://videos.liiga.fi/videos/eb5f9ed5-00d0-4f4d-add3-5b5b624696dc/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/eb5f9ed5-00d0-4f4d-add3-5b5b624696dc/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/eb5f9ed5-00d0-4f4d-add3-5b5b624696dc/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 60960461,
+          "scorerPlayer": {
+            "playerId": 60960461,
+            "firstName": "Alex",
+            "lastName": "Beaucage"
+          },
+          "logTime": "2026-12-04T17:35:25Z",
+          "winningGoal": false,
+          "gameTime": 2850,
+          "period": 3,
+          "eventId": 159,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            22396653
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 22396653,
+              "firstName": "Heikki",
+              "lastName": "Liedes"
+            }
+          ],
+          "plusPlayerIds": "96 43 93 16 18",
+          "minusPlayerIds": "4 2 19 18 80",
+          "homeTeamScore": 6,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "22396653": 9
+          },
+          "goalsSoFarInSeason": 11,
+          "videoClipUrl": "https://videos.liiga.fi/videos/90d4da11-691b-4f9e-b689-a4cfd5f6b773/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/90d4da11-691b-4f9e-b689-a4cfd5f6b773/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/90d4da11-691b-4f9e-b689-a4cfd5f6b773/thumbnail.jpeg"
+        }
+      ],
+      "powerplayInstances": 2,
+      "powerplayGoals": 2,
+      "shortHandedInstances": 3,
       "shortHandedGoals": 0,
+      "expectedGoals": 2.29,
       "ranking": 1,
       "gameStartDateTime": "2026-12-04T19:30:00+02:00",
       "logos": {
@@ -79242,12 +80077,13 @@
       "teamPlaceholder": null,
       "teamName": "Kärpät",
       "goals": 0,
-      "timeOut": null,
+      "timeOut": 1828,
       "goalEvents": [],
-      "powerplayInstances": 0,
+      "powerplayInstances": 3,
       "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "shortHandedInstances": 2,
       "shortHandedGoals": 0,
+      "expectedGoals": 1.45,
       "ranking": 6,
       "gameStartDateTime": "2026-12-04T19:30:00+02:00",
       "logos": {
@@ -79268,7 +80104,7 @@
       },
       {
         "index": 2,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 3,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 1200,
@@ -79276,7 +80112,7 @@
       },
       {
         "index": 3,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 3,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 2400,
@@ -79299,18 +80135,19 @@
         "endTime": 3900
       }
     ],
-    "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
-    "ended": false,
-    "gameTime": 0,
+    "finishedType": "ENDED_DURING_REGULAR_GAME_TIME",
+    "started": true,
+    "ended": true,
+    "gameTime": 3600,
+    "spectators": 3216,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://lukko.tmtickets.fi/EDP/Event/Index/76?position=15",
     "gamblingEvent": {
-      "homeTeamOdds": 185,
-      "awayTeamOdds": 370,
-      "tieOdds": 425,
+      "homeTeamOdds": 100,
+      "awayTeamOdds": 4800,
+      "tieOdds": 4800,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332582"
     },
     "iceRink": {
@@ -79322,7 +80159,7 @@
       "zip": "26100",
       "city": "RAUMA"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 3,
     "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -79336,13 +80173,171 @@
       "teamId": "168761288:hifk",
       "teamPlaceholder": null,
       "teamName": "HIFK",
-      "goals": 0,
+      "goals": 4,
       "timeOut": null,
-      "goalEvents": [],
-      "powerplayInstances": 0,
+      "goalEvents": [
+        {
+          "scorerPlayerId": 31519609,
+          "scorerPlayer": {
+            "playerId": 31519609,
+            "firstName": "Kasper",
+            "lastName": "Puutio"
+          },
+          "logTime": "2026-12-04T15:37:54Z",
+          "winningGoal": true,
+          "gameTime": 264,
+          "period": 1,
+          "eventId": 13,
+          "goalTypes": [
+            "SR"
+          ],
+          "assistantPlayerIds": [
+            60809982,
+            29948538
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 60809982,
+              "firstName": "Vincent",
+              "lastName": "Marleau"
+            },
+            {
+              "playerId": 29948538,
+              "firstName": "Sampo",
+              "lastName": "Ranta"
+            }
+          ],
+          "plusPlayerIds": "43 77 91 11 67 54",
+          "minusPlayerIds": "24 23 17 82 71",
+          "homeTeamScore": 1,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "29948538": 5,
+            "60809982": 9
+          },
+          "goalsSoFarInSeason": 3,
+          "videoClipUrl": "https://videos.liiga.fi/videos/c5a5155c-2af1-4585-839f-d75adba98c7d/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/c5a5155c-2af1-4585-839f-d75adba98c7d/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/c5a5155c-2af1-4585-839f-d75adba98c7d/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 29948538,
+          "scorerPlayer": {
+            "playerId": 29948538,
+            "firstName": "Sampo",
+            "lastName": "Ranta"
+          },
+          "logTime": "2026-12-04T17:17:24Z",
+          "winningGoal": false,
+          "gameTime": 2788,
+          "period": 3,
+          "eventId": 116,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            32701115,
+            22790602
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 32701115,
+              "firstName": "Niko",
+              "lastName": "Huuhtanen"
+            },
+            {
+              "playerId": 22790602,
+              "firstName": "Iiro",
+              "lastName": "Pakarinen"
+            }
+          ],
+          "plusPlayerIds": "67 81 27 88 91",
+          "minusPlayerIds": "88 20 41 83 10",
+          "homeTeamScore": 2,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "22790602": 18,
+            "32701115": 13
+          },
+          "goalsSoFarInSeason": 2,
+          "videoClipUrl": "https://videos.liiga.fi/videos/ce239452-5229-4885-bbdc-fbb190c6e9f4/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/ce239452-5229-4885-bbdc-fbb190c6e9f4/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/ce239452-5229-4885-bbdc-fbb190c6e9f4/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 34589827,
+          "scorerPlayer": {
+            "playerId": 34589827,
+            "firstName": "Aron",
+            "lastName": "Kiviharju"
+          },
+          "logTime": "2026-12-04T17:29:12Z",
+          "winningGoal": false,
+          "gameTime": 3212,
+          "period": 3,
+          "eventId": 134,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            60809982
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 60809982,
+              "firstName": "Vincent",
+              "lastName": "Marleau"
+            }
+          ],
+          "plusPlayerIds": "91 83 33 77 43",
+          "minusPlayerIds": "19 70 22 77 23",
+          "homeTeamScore": 3,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "60809982": 10
+          },
+          "goalsSoFarInSeason": 1,
+          "videoClipUrl": "https://videos.liiga.fi/videos/4d2fa3f6-8861-481d-be34-258cb889a09f/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/4d2fa3f6-8861-481d-be34-258cb889a09f/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/4d2fa3f6-8861-481d-be34-258cb889a09f/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 60809982,
+          "scorerPlayer": {
+            "playerId": 60809982,
+            "firstName": "Vincent",
+            "lastName": "Marleau"
+          },
+          "logTime": "2026-12-04T17:37:33Z",
+          "winningGoal": false,
+          "gameTime": 3481,
+          "period": 3,
+          "eventId": 149,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            31519609
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 31519609,
+              "firstName": "Kasper",
+              "lastName": "Puutio"
+            }
+          ],
+          "plusPlayerIds": "42 91 11 43 67",
+          "minusPlayerIds": "22 19 17 23 70",
+          "homeTeamScore": 4,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "31519609": 8
+          },
+          "goalsSoFarInSeason": 9,
+          "videoClipUrl": "https://videos.liiga.fi/videos/0fa4aacd-b5c2-4308-a1e2-d374f6eded36/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/0fa4aacd-b5c2-4308-a1e2-d374f6eded36/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/0fa4aacd-b5c2-4308-a1e2-d374f6eded36/thumbnail.jpeg"
+        }
+      ],
+      "powerplayInstances": 2,
       "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "shortHandedInstances": 2,
       "shortHandedGoals": 0,
+      "expectedGoals": 3.74,
       "ranking": 12,
       "gameStartDateTime": "2026-12-04T19:30:00+02:00",
       "logos": {
@@ -79359,10 +80354,11 @@
       "goals": 0,
       "timeOut": null,
       "goalEvents": [],
-      "powerplayInstances": 0,
+      "powerplayInstances": 2,
       "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "shortHandedInstances": 2,
       "shortHandedGoals": 0,
+      "expectedGoals": 3.57,
       "ranking": 17,
       "gameStartDateTime": "2026-12-04T19:30:00+02:00",
       "logos": {
@@ -79375,7 +80371,7 @@
     "periods": [
       {
         "index": 1,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 1,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 0,
@@ -79391,7 +80387,7 @@
       },
       {
         "index": 3,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 3,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 2400,
@@ -79414,18 +80410,19 @@
         "endTime": 3900
       }
     ],
-    "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
-    "ended": false,
-    "gameTime": 0,
+    "finishedType": "ENDED_DURING_REGULAR_GAME_TIME",
+    "started": true,
+    "ended": true,
+    "gameTime": 3600,
+    "spectators": 7031,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/hifk-kookoo-lippuja/1491957586",
     "gamblingEvent": {
-      "homeTeamOdds": 157,
-      "awayTeamOdds": 500,
-      "tieOdds": 485,
+      "homeTeamOdds": 102,
+      "awayTeamOdds": 4200,
+      "tieOdds": 4200,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332586"
     },
     "iceRink": {
@@ -79437,7 +80434,7 @@
       "zip": "00250",
       "city": "HELSINKI"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 3,
     "cacheUpdateDate": "2026-06-02T08:20:06Z",
     "stale": false,
     "serie": "RUNKOSARJA",
