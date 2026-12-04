@@ -78963,9 +78963,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/jukurit/",
     "gamblingEvent": {
-      "homeTeamOdds": 292,
-      "awayTeamOdds": 227,
-      "tieOdds": 370,
+      "homeTeamOdds": 306,
+      "awayTeamOdds": 222,
+      "tieOdds": 375,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332575"
     },
     "iceRink": {
@@ -79078,9 +79078,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://vaasansport.tmtickets.fi",
     "gamblingEvent": {
-      "homeTeamOdds": 258,
-      "awayTeamOdds": 248,
-      "tieOdds": 380,
+      "homeTeamOdds": 252,
+      "awayTeamOdds": 260,
+      "tieOdds": 385,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332581"
     },
     "iceRink": {
@@ -79193,9 +79193,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/hctps/",
     "gamblingEvent": {
-      "homeTeamOdds": 210,
-      "awayTeamOdds": 315,
-      "tieOdds": 385,
+      "homeTeamOdds": 211,
+      "awayTeamOdds": 320,
+      "tieOdds": 390,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332578"
     },
     "iceRink": {
@@ -79308,9 +79308,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://lukko.tmtickets.fi/EDP/Event/Index/76?position=15",
     "gamblingEvent": {
-      "homeTeamOdds": 182,
-      "awayTeamOdds": 375,
-      "tieOdds": 420,
+      "homeTeamOdds": 185,
+      "awayTeamOdds": 370,
+      "tieOdds": 425,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332582"
     },
     "iceRink": {
@@ -79423,9 +79423,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/hifk-kookoo-lippuja/1491957586",
     "gamblingEvent": {
-      "homeTeamOdds": 159,
-      "awayTeamOdds": 465,
-      "tieOdds": 475,
+      "homeTeamOdds": 157,
+      "awayTeamOdds": 500,
+      "tieOdds": 485,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1332586"
     },
     "iceRink": {
@@ -79537,6 +79537,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://liveday.fi/stores/2vjYW5qER9OnYBi0Ds6U3bqeh2l",
+    "gamblingEvent": {
+      "homeTeamOdds": 331,
+      "awayTeamOdds": 205,
+      "tieOdds": 375,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338207"
+    },
     "iceRink": {
       "id": 31,
       "name": "Hämeenlinnan jäähalli I",
@@ -79646,6 +79652,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://jyp.tmtickets.fi/Events",
+    "gamblingEvent": {
+      "homeTeamOdds": 290,
+      "awayTeamOdds": 222,
+      "tieOdds": 390,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338206"
+    },
     "iceRink": {
       "id": 39,
       "name": "Jyväskylän jäähalli",
