@@ -80143,7 +80143,7 @@
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
-    "buyTicketsUrl": "https://lukko.tmtickets.fi/EDP/Event/Index/76?position=15",
+    "buyTicketsUrl": "https://lukko.tmtickets.fi/",
     "gamblingEvent": {
       "homeTeamOdds": 100,
       "awayTeamOdds": 4800,
@@ -80418,7 +80418,7 @@
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
-    "buyTicketsUrl": "https://www.ticketmaster.fi/event/hifk-kookoo-lippuja/1491957586",
+    "buyTicketsUrl": "https://www.ticketmaster.fi/artist/hifk-lippuja/90363",
     "gamblingEvent": {
       "homeTeamOdds": 102,
       "awayTeamOdds": 4200,
@@ -80535,9 +80535,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://liveday.fi/stores/2vjYW5qER9OnYBi0Ds6U3bqeh2l",
     "gamblingEvent": {
-      "homeTeamOdds": 331,
-      "awayTeamOdds": 205,
-      "tieOdds": 375,
+      "homeTeamOdds": 335,
+      "awayTeamOdds": 207,
+      "tieOdds": 380,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338207"
     },
     "iceRink": {
@@ -80650,9 +80650,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://jyp.tmtickets.fi/Events",
     "gamblingEvent": {
-      "homeTeamOdds": 290,
+      "homeTeamOdds": 292,
       "awayTeamOdds": 222,
-      "tieOdds": 390,
+      "tieOdds": 395,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338206"
     },
     "iceRink": {
