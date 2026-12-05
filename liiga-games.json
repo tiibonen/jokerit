@@ -80650,7 +80650,7 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://jyp.tmtickets.fi/Events",
     "gamblingEvent": {
-      "homeTeamOdds": 292,
+      "homeTeamOdds": 295,
       "awayTeamOdds": 222,
       "tieOdds": 395,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338206"
@@ -80764,6 +80764,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://kookoo.tmtickets.fi/EDP/Event/Index/125?position=20",
+    "gamblingEvent": {
+      "homeTeamOdds": 355,
+      "awayTeamOdds": 187,
+      "tieOdds": 440,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338203"
+    },
     "iceRink": {
       "id": 74,
       "name": "Kouvolan jäähalli",
@@ -80873,6 +80879,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://lukko.tmtickets.fi/EDP/Event/Index/77?position=16",
+    "gamblingEvent": {
+      "homeTeamOdds": 172,
+      "awayTeamOdds": 430,
+      "tieOdds": 435,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338205"
+    },
     "iceRink": {
       "id": 166,
       "name": "Rauman jäähalli / Äijänsuo Areena",
@@ -80982,6 +80994,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://elippu.net/saipa/53:592?affiliate=ADV",
+    "gamblingEvent": {
+      "homeTeamOdds": 162,
+      "awayTeamOdds": 485,
+      "tieOdds": 440,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338204"
+    },
     "iceRink": {
       "id": 89,
       "name": "Lappeenrannan jäähalli I",
@@ -81092,9 +81110,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/pelicans/",
     "gamblingEvent": {
-      "homeTeamOdds": 232,
+      "homeTeamOdds": 235,
       "awayTeamOdds": 275,
-      "tieOdds": 390,
+      "tieOdds": 395,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338208"
     },
     "iceRink": {
@@ -81206,6 +81224,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/assat-kalpa-lippuja/779547113",
+    "gamblingEvent": {
+      "homeTeamOdds": 222,
+      "awayTeamOdds": 298,
+      "tieOdds": 385,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1338209"
+    },
     "iceRink": {
       "id": 153,
       "name": "Porin jäähalli I",
