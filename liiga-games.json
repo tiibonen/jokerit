@@ -82962,6 +82962,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://jyp.tmtickets.fi/Events",
+    "gamblingEvent": {
+      "homeTeamOdds": 185,
+      "awayTeamOdds": 370,
+      "tieOdds": 415,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354927"
+    },
     "iceRink": {
       "id": 39,
       "name": "Jyväskylän jäähalli",
@@ -83180,6 +83186,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/hifk-sport-lippuja/1458688215",
+    "gamblingEvent": {
+      "homeTeamOdds": 0,
+      "awayTeamOdds": 0,
+      "tieOdds": 0,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354929"
+    },
     "iceRink": {
       "id": 21,
       "name": "Helsingin jäähalli I",
