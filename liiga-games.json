@@ -76532,7 +76532,7 @@
           "goalTypes": [],
           "assistantPlayerIds": [
             60905049,
-            30636693
+            60972169
           ],
           "assistantPlayers": [
             {
@@ -76541,9 +76541,9 @@
               "lastName": "Nyberg"
             },
             {
-              "playerId": 30636693,
-              "firstName": "Aleks",
-              "lastName": "Haatanen"
+              "playerId": 60972169,
+              "firstName": "Luke",
+              "lastName": "Henman"
             }
           ],
           "plusPlayerIds": "25 28 67 21 92",
@@ -76551,8 +76551,8 @@
           "homeTeamScore": 2,
           "awayTeamScore": 0,
           "assistsSoFarInSeason": {
-            "30636693": 16,
-            "60905049": 7
+            "60905049": 7,
+            "60972169": 19
           },
           "goalsSoFarInSeason": 1,
           "videoClipUrl": "https://videos.liiga.fi/videos/6f1eef10-89d3-453a-a42b-8a6d32c97c7a/playlist.m3u8",
@@ -79320,7 +79320,7 @@
           ],
           "assistantPlayerIds": [
             60351425,
-            22805092
+            60744055
           ],
           "assistantPlayers": [
             {
@@ -79329,9 +79329,9 @@
               "lastName": "Åkerström"
             },
             {
-              "playerId": 22805092,
-              "firstName": "Oula",
-              "lastName": "Palve"
+              "playerId": 60744055,
+              "firstName": "Johan",
+              "lastName": "Sundström"
             }
           ],
           "plusPlayerIds": null,
@@ -79339,8 +79339,8 @@
           "homeTeamScore": 2,
           "awayTeamScore": 1,
           "assistsSoFarInSeason": {
-            "22805092": 10,
-            "60351425": 12
+            "60351425": 12,
+            "60744055": 6
           },
           "goalsSoFarInSeason": 9,
           "videoClipUrl": "https://videos.liiga.fi/videos/9b743e5f-f4e9-4b57-acd5-afa40627e2ee/playlist.m3u8",
@@ -83077,6 +83077,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://elippu.net/saipa/53:593?affiliate=ADV",
+    "gamblingEvent": {
+      "homeTeamOdds": 187,
+      "awayTeamOdds": 360,
+      "tieOdds": 420,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354928"
+    },
     "iceRink": {
       "id": 89,
       "name": "Lappeenrannan jäähalli I",
@@ -83187,9 +83193,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/hifk-sport-lippuja/1458688215",
     "gamblingEvent": {
-      "homeTeamOdds": 0,
-      "awayTeamOdds": 0,
-      "tieOdds": 0,
+      "homeTeamOdds": 178,
+      "awayTeamOdds": 400,
+      "tieOdds": 415,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354929"
     },
     "iceRink": {
@@ -83301,6 +83307,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/en/artist/tappara/",
+    "gamblingEvent": {
+      "homeTeamOdds": 180,
+      "awayTeamOdds": 400,
+      "tieOdds": 400,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354930"
+    },
     "iceRink": {
       "id": 537,
       "name": "Tampereen Kansi Areena",
@@ -83955,6 +83967,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/artist/jokerit-lippuja/973335",
+    "gamblingEvent": {
+      "homeTeamOdds": 240,
+      "awayTeamOdds": 260,
+      "tieOdds": 400,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1361058"
+    },
     "iceRink": {
       "id": 17,
       "name": "Helsinki Areena",
