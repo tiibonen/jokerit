@@ -82963,9 +82963,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://jyp.tmtickets.fi/Events",
     "gamblingEvent": {
-      "homeTeamOdds": 185,
-      "awayTeamOdds": 370,
-      "tieOdds": 415,
+      "homeTeamOdds": 189,
+      "awayTeamOdds": 360,
+      "tieOdds": 420,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354927"
     },
     "iceRink": {
@@ -83078,9 +83078,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://elippu.net/saipa/53:593?affiliate=ADV",
     "gamblingEvent": {
-      "homeTeamOdds": 187,
-      "awayTeamOdds": 360,
-      "tieOdds": 420,
+      "homeTeamOdds": 181,
+      "awayTeamOdds": 385,
+      "tieOdds": 430,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354928"
     },
     "iceRink": {
@@ -83193,9 +83193,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/hifk-sport-lippuja/1458688215",
     "gamblingEvent": {
-      "homeTeamOdds": 178,
-      "awayTeamOdds": 400,
-      "tieOdds": 415,
+      "homeTeamOdds": 192,
+      "awayTeamOdds": 360,
+      "tieOdds": 410,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354929"
     },
     "iceRink": {
@@ -83308,9 +83308,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/en/artist/tappara/",
     "gamblingEvent": {
-      "homeTeamOdds": 180,
-      "awayTeamOdds": 400,
-      "tieOdds": 400,
+      "homeTeamOdds": 181,
+      "awayTeamOdds": 405,
+      "tieOdds": 405,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1354930"
     },
     "iceRink": {
@@ -83858,6 +83858,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/assat-kookoo-lippuja/1292941396",
+    "gamblingEvent": {
+      "homeTeamOdds": 174,
+      "awayTeamOdds": 405,
+      "tieOdds": 435,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1549180"
+    },
     "iceRink": {
       "id": 153,
       "name": "Porin jäähalli I",
