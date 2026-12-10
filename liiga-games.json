@@ -86369,6 +86369,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/pelicans/",
+    "gamblingEvent": {
+      "homeTeamOdds": 228,
+      "awayTeamOdds": 292,
+      "tieOdds": 365,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1372024"
+    },
     "iceRink": {
       "id": 85,
       "name": "Lahden jäähalli",
@@ -86805,6 +86811,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://vaasansport.tmtickets.fi",
+    "gamblingEvent": {
+      "homeTeamOdds": 248,
+      "awayTeamOdds": 265,
+      "tieOdds": 365,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1372025"
+    },
     "iceRink": {
       "id": 205,
       "name": "Vaasan jäähalli I",
