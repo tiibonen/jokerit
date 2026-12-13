@@ -1,24 +1,24 @@
 {
-  "updatedAt": "12.12.2026 18:26",
+  "updatedAt": "13.12.2026 08:43",
   "team": {
     "name": "Jokerit",
     "position": 16,
-    "games": 30,
+    "games": 31,
     "wins": 10,
     "losses": 18,
-    "ot": 2,
-    "points": 32
+    "ot": 3,
+    "points": 33
   },
   "nextGame": {
-    "date": "12.12.2026",
-    "time": "17:00",
-    "home": "KalPa",
-    "away": "Jokerit"
+    "date": "16.12.2026",
+    "time": "18:30",
+    "home": "Jokerit",
+    "away": "Lukko"
   },
   "lastGame": {
-    "date": "11.12.2026",
-    "home": "JYP",
+    "date": "12.12.2026",
+    "home": "KalPa",
     "away": "Jokerit",
-    "result": "1–2"
+    "result": "2–1"
   }
 }
