@@ -92908,9 +92908,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/jukurit/",
     "gamblingEvent": {
-      "homeTeamOdds": 214,
+      "homeTeamOdds": 215,
       "awayTeamOdds": 315,
-      "tieOdds": 375,
+      "tieOdds": 380,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1409806"
     },
     "iceRink": {
@@ -93023,9 +93023,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://jyp.tmtickets.fi/Events",
     "gamblingEvent": {
-      "homeTeamOdds": 197,
+      "homeTeamOdds": 198,
       "awayTeamOdds": 340,
-      "tieOdds": 400,
+      "tieOdds": 405,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1409808"
     },
     "iceRink": {
@@ -93138,9 +93138,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/pelicans/",
     "gamblingEvent": {
-      "homeTeamOdds": 215,
-      "awayTeamOdds": 308,
-      "tieOdds": 380,
+      "homeTeamOdds": 217,
+      "awayTeamOdds": 310,
+      "tieOdds": 385,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1409810"
     },
     "iceRink": {
@@ -93253,9 +93253,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://elippu.net/saipa/53:595?affiliate=ADV",
     "gamblingEvent": {
-      "homeTeamOdds": 174,
-      "awayTeamOdds": 415,
-      "tieOdds": 420,
+      "homeTeamOdds": 175,
+      "awayTeamOdds": 420,
+      "tieOdds": 425,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1409809"
     },
     "iceRink": {
@@ -93368,9 +93368,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/hifk-lukko-lippuja/1307777321",
     "gamblingEvent": {
-      "homeTeamOdds": 257,
-      "awayTeamOdds": 245,
-      "tieOdds": 390,
+      "homeTeamOdds": 264,
+      "awayTeamOdds": 244,
+      "tieOdds": 395,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1409807"
     },
     "iceRink": {
@@ -93484,8 +93484,8 @@
     "buyTicketsUrl": "https://www.lippu.fi/en/artist/tappara/",
     "gamblingEvent": {
       "homeTeamOdds": 161,
-      "awayTeamOdds": 485,
-      "tieOdds": 440,
+      "awayTeamOdds": 500,
+      "tieOdds": 450,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1409805"
     },
     "iceRink": {
@@ -94033,6 +94033,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://vaasansport.tmtickets.fi",
+    "gamblingEvent": {
+      "homeTeamOdds": 295,
+      "awayTeamOdds": 217,
+      "tieOdds": 395,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1415168"
+    },
     "iceRink": {
       "id": 205,
       "name": "Vaasan jäähalli I",
