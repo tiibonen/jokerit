@@ -95103,6 +95103,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://kalpa.tmtickets.fi/EDP/Event/Index/149?position=18",
+    "gamblingEvent": {
+      "homeTeamOdds": 340,
+      "awayTeamOdds": 200,
+      "tieOdds": 390,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1415177"
+    },
     "iceRink": {
       "id": 78,
       "name": "Kuopion jäähalli",
