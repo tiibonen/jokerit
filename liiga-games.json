@@ -96859,9 +96859,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/artist/jokerit-lippuja/973335",
     "gamblingEvent": {
-      "homeTeamOdds": 335,
-      "awayTeamOdds": 195,
-      "tieOdds": 410,
+      "homeTeamOdds": 345,
+      "awayTeamOdds": 194,
+      "tieOdds": 420,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1419688"
     },
     "iceRink": {
@@ -96974,8 +96974,8 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/hctps/",
     "gamblingEvent": {
-      "homeTeamOdds": 210,
-      "awayTeamOdds": 308,
+      "homeTeamOdds": 212,
+      "awayTeamOdds": 304,
       "tieOdds": 395,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1393866"
     },
