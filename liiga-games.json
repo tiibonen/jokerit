@@ -97347,10 +97347,11 @@
       "goals": 0,
       "timeOut": null,
       "goalEvents": [],
-      "powerplayInstances": 0,
+      "powerplayInstances": 1,
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 1.75,
       "ranking": 8,
       "gameStartDateTime": "2026-12-21T18:00:00+02:00",
       "logos": {
@@ -97369,8 +97370,9 @@
       "goalEvents": [],
       "powerplayInstances": 0,
       "powerplayGoals": 0,
-      "shortHandedInstances": 0,
+      "shortHandedInstances": 1,
       "shortHandedGoals": 0,
+      "expectedGoals": 0.37,
       "ranking": 6,
       "gameStartDateTime": "2026-12-21T18:00:00+02:00",
       "logos": {
@@ -97423,17 +97425,18 @@
       }
     ],
     "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
+    "started": true,
     "ended": false,
-    "gameTime": 0,
+    "gameTime": 1200,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/hctps/",
     "gamblingEvent": {
-      "homeTeamOdds": 214,
-      "awayTeamOdds": 307,
-      "tieOdds": 400,
+      "homeTeamOdds": 222,
+      "awayTeamOdds": 310,
+      "tieOdds": 340,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1393866"
     },
     "iceRink": {
@@ -97445,7 +97448,7 @@
       "zip": "20210",
       "city": "TURKU"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 1,
     "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -97466,6 +97469,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0.0018,
       "ranking": 15,
       "gameStartDateTime": "2026-12-21T18:30:00+02:00",
       "logos": {
@@ -97486,6 +97490,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0.0078,
       "ranking": 9,
       "gameStartDateTime": "2026-12-21T18:30:00+02:00",
       "logos": {
@@ -97538,17 +97543,18 @@
       }
     ],
     "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
+    "started": true,
     "ended": false,
-    "gameTime": 0,
+    "gameTime": 121,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://vaasansport.tmtickets.fi",
     "gamblingEvent": {
-      "homeTeamOdds": 380,
-      "awayTeamOdds": 188,
-      "tieOdds": 405,
+      "homeTeamOdds": 334,
+      "awayTeamOdds": 195,
+      "tieOdds": 400,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1425739"
     },
     "iceRink": {
@@ -97560,7 +97566,7 @@
       "zip": "65350",
       "city": "VAASA"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 1,
     "cacheUpdateDate": "2026-06-02T08:20:07Z",
     "stale": false,
     "serie": "RUNKOSARJA",
