@@ -98416,9 +98416,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/karpat-jyp-lippuja/771045552",
     "gamblingEvent": {
-      "homeTeamOdds": 240,
-      "awayTeamOdds": 260,
-      "tieOdds": 395,
+      "homeTeamOdds": 232,
+      "awayTeamOdds": 270,
+      "tieOdds": 400,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1452750"
     },
     "iceRink": {
