@@ -99820,11 +99820,11 @@
           "videoThumbnailUrl": "https://videos.liiga.fi/videos/e4238c12-842a-4ca4-b789-f7681ad3cf0a/thumbnail.jpeg"
         },
         {
-          "scorerPlayerId": 61081277,
+          "scorerPlayerId": 40005133,
           "scorerPlayer": {
-            "playerId": 61081277,
-            "firstName": "Lukas",
-            "lastName": "Haudum"
+            "playerId": 40005133,
+            "firstName": "Sisu-Petteri",
+            "lastName": "Lehtonen"
           },
           "logTime": "2026-12-26T15:08:23Z",
           "winningGoal": false,
@@ -99833,14 +99833,14 @@
           "eventId": 212,
           "goalTypes": [],
           "assistantPlayerIds": [
-            60660278,
+            60953549,
             60799830
           ],
           "assistantPlayers": [
             {
-              "playerId": 60660278,
-              "firstName": "Lars",
-              "lastName": "Bryggman"
+              "playerId": 60953549,
+              "firstName": "Axel",
+              "lastName": "Landen"
             },
             {
               "playerId": 60799830,
@@ -99853,10 +99853,10 @@
           "homeTeamScore": 3,
           "awayTeamScore": 4,
           "assistsSoFarInSeason": {
-            "60660278": 11,
-            "60799830": 15
+            "60799830": 15,
+            "60953549": 9
           },
-          "goalsSoFarInSeason": 10,
+          "goalsSoFarInSeason": 1,
           "videoClipUrl": null,
           "videoClipPlaylistUrl": null,
           "videoThumbnailUrl": null
@@ -104736,7 +104736,7 @@
     "buyTicketsUrl": "https://jyp.tmtickets.fi/Events",
     "gamblingEvent": {
       "homeTeamOdds": 171,
-      "awayTeamOdds": 425,
+      "awayTeamOdds": 430,
       "tieOdds": 430,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1474302"
     },
@@ -104849,6 +104849,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://kookoo.tmtickets.fi/EDP/Event/Index/140?position=25",
+    "gamblingEvent": {
+      "homeTeamOdds": 232,
+      "awayTeamOdds": 270,
+      "tieOdds": 405,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1474309"
+    },
     "iceRink": {
       "id": 74,
       "name": "Kouvolan jäähalli",
@@ -104959,9 +104965,9 @@
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/karpat-tappara-lippuja/300749759",
     "gamblingEvent": {
-      "homeTeamOdds": 301,
+      "homeTeamOdds": 302,
       "awayTeamOdds": 217,
-      "tieOdds": 385,
+      "tieOdds": 390,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1474305"
     },
     "iceRink": {
@@ -105075,7 +105081,7 @@
     "buyTicketsUrl": "https://elippu.net/saipa/53:597?affiliate=ADV",
     "gamblingEvent": {
       "homeTeamOdds": 198,
-      "awayTeamOdds": 325,
+      "awayTeamOdds": 326,
       "tieOdds": 415,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1474298"
     },
@@ -105188,6 +105194,12 @@
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/hctps/",
+    "gamblingEvent": {
+      "homeTeamOdds": 244,
+      "awayTeamOdds": 268,
+      "tieOdds": 375,
+      "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1474304"
+    },
     "iceRink": {
       "id": 199,
       "name": "Turun Monitoimihalli Oy",
