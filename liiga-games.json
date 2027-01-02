@@ -106494,13 +106494,99 @@
       "teamId": "168761288:hifk",
       "teamPlaceholder": null,
       "teamName": "HIFK",
-      "goals": 0,
+      "goals": 2,
       "timeOut": null,
-      "goalEvents": [],
+      "goalEvents": [
+        {
+          "scorerPlayerId": 28436261,
+          "scorerPlayer": {
+            "playerId": 28436261,
+            "firstName": "Ottoville",
+            "lastName": "Leppänen"
+          },
+          "logTime": "2027-01-02T12:27:56Z",
+          "winningGoal": false,
+          "gameTime": 1077,
+          "period": 1,
+          "eventId": 33,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            34589827,
+            24962616
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 34589827,
+              "firstName": "Aron",
+              "lastName": "Kiviharju"
+            },
+            {
+              "playerId": 24962616,
+              "firstName": "Kasperi",
+              "lastName": "Ojantakanen"
+            }
+          ],
+          "plusPlayerIds": "93 24 33 19 83",
+          "minusPlayerIds": "41 56 17 6 24",
+          "homeTeamScore": 1,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "24962616": 3,
+            "34589827": 15
+          },
+          "goalsSoFarInSeason": 2,
+          "videoClipUrl": "https://videos.liiga.fi/videos/e409a02d-c47a-4cc5-9c1b-65c5ea360d35/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/e409a02d-c47a-4cc5-9c1b-65c5ea360d35/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/e409a02d-c47a-4cc5-9c1b-65c5ea360d35/thumbnail.jpeg"
+        },
+        {
+          "scorerPlayerId": 34589827,
+          "scorerPlayer": {
+            "playerId": 34589827,
+            "firstName": "Aron",
+            "lastName": "Kiviharju"
+          },
+          "logTime": "2027-01-02T12:56:17Z",
+          "winningGoal": false,
+          "gameTime": 1441,
+          "period": 2,
+          "eventId": 52,
+          "goalTypes": [],
+          "assistantPlayerIds": [
+            32675788,
+            32701115
+          ],
+          "assistantPlayers": [
+            {
+              "playerId": 32675788,
+              "firstName": "Daniel",
+              "lastName": "Mäkiaho"
+            },
+            {
+              "playerId": 32701115,
+              "firstName": "Niko",
+              "lastName": "Huuhtanen"
+            }
+          ],
+          "plusPlayerIds": "88 33 83 81 71",
+          "minusPlayerIds": "6 11 40 94 72",
+          "homeTeamScore": 2,
+          "awayTeamScore": 0,
+          "assistsSoFarInSeason": {
+            "32675788": 24,
+            "32701115": 21
+          },
+          "goalsSoFarInSeason": 2,
+          "videoClipUrl": "https://videos.liiga.fi/videos/ade67ecb-b877-4be4-9dec-5cba1a43e11c/playlist.m3u8",
+          "videoClipPlaylistUrl": "https://videos.liiga.fi/videos/ade67ecb-b877-4be4-9dec-5cba1a43e11c/playlist.m3u8",
+          "videoThumbnailUrl": "https://videos.liiga.fi/videos/ade67ecb-b877-4be4-9dec-5cba1a43e11c/thumbnail.jpeg"
+        }
+      ],
       "powerplayInstances": 0,
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 1.48,
       "ranking": 6,
       "gameStartDateTime": "2027-01-02T16:00:00+02:00",
       "logos": {
@@ -106521,6 +106607,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0.57,
       "ranking": 10,
       "gameStartDateTime": "2027-01-02T16:00:00+02:00",
       "logos": {
@@ -106533,7 +106620,7 @@
     "periods": [
       {
         "index": 1,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 1,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 0,
@@ -106541,7 +106628,7 @@
       },
       {
         "index": 2,
-        "homeTeamGoals": 0,
+        "homeTeamGoals": 1,
         "awayTeamGoals": 0,
         "category": "NORMAL",
         "startTime": 1200,
@@ -106573,17 +106660,18 @@
       }
     ],
     "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
+    "started": true,
     "ended": false,
-    "gameTime": 0,
+    "gameTime": 1584,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/hifk-tappara-lippuja/188181527",
     "gamblingEvent": {
-      "homeTeamOdds": 265,
-      "awayTeamOdds": 244,
-      "tieOdds": 390,
+      "homeTeamOdds": 118,
+      "awayTeamOdds": 1300,
+      "tieOdds": 700,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1490297"
     },
     "iceRink": {
@@ -106595,7 +106683,7 @@
       "zip": "00250",
       "city": "HELSINKI"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 2,
     "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -106616,6 +106704,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 2,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -106636,6 +106725,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 8,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -106688,17 +106778,18 @@
       }
     ],
     "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
+    "started": true,
     "ended": false,
     "gameTime": 0,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/ilves/",
     "gamblingEvent": {
-      "homeTeamOdds": 167,
-      "awayTeamOdds": 465,
-      "tieOdds": 435,
+      "homeTeamOdds": 180,
+      "awayTeamOdds": 400,
+      "tieOdds": 425,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1490294"
     },
     "iceRink": {
@@ -106731,6 +106822,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 7,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -106751,6 +106843,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 3,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -106803,16 +106896,17 @@
       }
     ],
     "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
+    "started": true,
     "ended": false,
-    "gameTime": 0,
+    "gameTime": 9,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://kiekkoespoo.tmtickets.fi",
     "gamblingEvent": {
-      "homeTeamOdds": 270,
-      "awayTeamOdds": 234,
+      "homeTeamOdds": 265,
+      "awayTeamOdds": 237,
       "tieOdds": 405,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1490299"
     },
@@ -106825,7 +106919,7 @@
       "zip": "02200",
       "city": "ESPOO"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 1,
     "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -106846,6 +106940,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 9,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -106866,6 +106961,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 13,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -106921,13 +107017,14 @@
     "started": false,
     "ended": false,
     "gameTime": 0,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/karpat-hpk-lippuja/1286612205",
     "gamblingEvent": {
-      "homeTeamOdds": 262,
-      "awayTeamOdds": 250,
+      "homeTeamOdds": 265,
+      "awayTeamOdds": 248,
       "tieOdds": 380,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1490298"
     },
@@ -106961,6 +107058,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 1,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -106981,6 +107079,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 17,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -107033,17 +107132,18 @@
       }
     ],
     "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
+    "started": true,
     "ended": false,
-    "gameTime": 0,
+    "gameTime": 16,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://lukko.tmtickets.fi/EDP/Event/Index/81?position=20",
     "gamblingEvent": {
-      "homeTeamOdds": 164,
-      "awayTeamOdds": 460,
-      "tieOdds": 465,
+      "homeTeamOdds": 165,
+      "awayTeamOdds": 445,
+      "tieOdds": 460,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1490303"
     },
     "iceRink": {
@@ -107055,7 +107155,7 @@
       "zip": "26100",
       "city": "RAUMA"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 1,
     "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -107076,6 +107176,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 12,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -107096,6 +107197,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 5,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -107148,16 +107250,17 @@
       }
     ],
     "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
+    "started": true,
     "ended": false,
     "gameTime": 0,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.lippu.fi/artist/pelicans/",
     "gamblingEvent": {
-      "homeTeamOdds": 195,
-      "awayTeamOdds": 370,
+      "homeTeamOdds": 194,
+      "awayTeamOdds": 375,
       "tieOdds": 385,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1490308"
     },
@@ -107170,7 +107273,7 @@
       "zip": "15110",
       "city": "LAHTI"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 1,
     "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
@@ -107191,6 +107294,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 11,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -107211,6 +107315,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 15,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -107266,13 +107371,14 @@
     "started": false,
     "ended": false,
     "gameTime": 0,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/event/assat-sport-lippuja/88111727",
     "gamblingEvent": {
-      "homeTeamOdds": 214,
-      "awayTeamOdds": 315,
+      "homeTeamOdds": 220,
+      "awayTeamOdds": 305,
       "tieOdds": 385,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1490309"
     },
@@ -107306,6 +107412,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 16,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -107326,6 +107433,7 @@
       "powerplayGoals": 0,
       "shortHandedInstances": 0,
       "shortHandedGoals": 0,
+      "expectedGoals": 0,
       "ranking": 14,
       "gameStartDateTime": "2027-01-02T17:00:00+02:00",
       "logos": {
@@ -107378,17 +107486,18 @@
       }
     ],
     "finishedType": "ACTIVE_OR_NOT_STARTED",
-    "started": false,
+    "started": true,
     "ended": false,
-    "gameTime": 0,
+    "gameTime": 6,
+    "spectators": 0,
     "playOffPair": 0,
     "playOffPhase": 0,
     "playOffReqWins": 0,
     "buyTicketsUrl": "https://www.ticketmaster.fi/artist/jokerit-lippuja/973335",
     "gamblingEvent": {
-      "homeTeamOdds": 210,
+      "homeTeamOdds": 212,
       "awayTeamOdds": 315,
-      "tieOdds": 400,
+      "tieOdds": 395,
       "url": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-1-1&kohde=1-c_1490292"
     },
     "iceRink": {
@@ -107400,7 +107509,7 @@
       "zip": "00240",
       "city": "HELSINKI"
     },
-    "currentPeriod": 0,
+    "currentPeriod": 1,
     "cacheUpdateDate": "2026-06-02T08:20:08Z",
     "stale": false,
     "serie": "RUNKOSARJA",
